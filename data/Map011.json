@@ -2669,7 +2669,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]・・・・・"
+                                "\\F[6]..."
                             ]
                         },
                         {
@@ -2688,7 +2688,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]（...I... I kinda need to pee.）"
+                                "\\F[14](...I... I kinda need to pee.)"
                             ],
                             "_original": "\\F[14]（・・・・お、おしっこしたいかも。）"
                         },
@@ -3518,7 +3518,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]・・・・・・・・"
+                                "\\F[14]..."
                             ]
                         },
                         {
@@ -3696,7 +3696,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Chatting about nothing in particular, Lilia and the others\ngot off at the station."
+                                "Chatting about nothing in particular, Lilia and Akari got\noff at the station."
                             ],
                             "_original": "たわいもない雑談をしてリリアたちは駅を降りた。"
                         },
@@ -3963,8 +3963,8 @@
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "Stand near the door",
-                                    "Stand in the back"
+                                    "Stand near the doors",
+                                    "Stand at the back"
                                 ],
                                 -1,
                                 -1,

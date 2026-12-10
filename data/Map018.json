@@ -1427,7 +1427,7 @@
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Author: Suzuo Materials Used (honorifics omitted) Fonts Used"
+                                ""
                             ],
                             "_original": "\n作者　すずお\n使用素材（敬称略）\n使用フォント「ShipporiMincho-Regular」\n　　　　　　「ShipporiMincho-Medium」\nCopyright 2021 The Shippori Min Project Authors\nぬのしせ。（https://qlsddc.booth.pm/）\nマップチップ・タイルセット05 『学生寮・日本の住宅・現代・室\n内・屋内・内装・家の中』\nマップチップ・タイルセット15 『地下通路・トンネル・駅の通路\n・現代・日本』\n現代日本都市タイルセット\n【権利表記】(C) Grayfax software\nどらぴかドットマップ素材 現代街内装編\n【権利表記】(C) 2021 Pika's Game\nKR学校タイルセット\n【権利表記】(C) Kokoro Reflections\nSERIALGAMES 住みたい街タイルセット\n【権利表記】(C) 2022 SERIALGAMES Inc.\nドット絵世界　公園タイルセット　Japanese Park Tileset\nhttp://yms.main.jp\npixartworld@gmail.com\nよわぴよマップチップ素材集【 イベント・矢印 】\nhapiposyuna（https://x.com/hapiposyuna）\n白黒洋菓子店（https://noir-et-blanc-patisserie.amebaownd.\ncom）\nMZ版ウィンドウスキン\nケケー(http://kekeelabo.com)\n湿度ケイ(https://shitsudok.theblog.me）\nDarkPlasma(https://elleonard.github.io/DarkPlasma-MZ-Plugins\n/)\nんーぞー(https://x.com/nz_prism\nトリアコンタン(https://triacontane.blogspot.com)\nmattuup(https://x.com/mattuup)\nルルの教会 (https://nine-yusha.com/)\nNUUN(https://github.com/nuun888/MZ)\nアイストマトバズーカ(https://icedtomato.booth.pm/items/43725\n13)\n音楽：魔王魂\n効果音：ポケットサウンド – https://pocket-se.info/\n音声素材：OtoLogic\nフリーBGM・音楽素材MusMus (https://musmus.main.jp)\nサイト名：On-Jin ～音人～　■サイトアドレス：https://on-jin.\ncom/\nとんび@鳶嶋工房(tonbi.jp)\nGY. Materials(http://gymaterials.jp/)\nオコジョ彗星\n  　　　　　　　Thank you for playing"
                         },
@@ -1435,105 +1435,168 @@
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "\"ShipporiMincho-Regular\" \"ShipporiMincho-Medium\" Copyright"
+                                "Author: Suzuo"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "2021 The Shippori Min Project Authors Nunoshise."
+                                ""
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://qlsddc.booth.pm/) Map Chip & Tileset 05 \"Student"
+                                "Materials Used (honorifics omitted)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Dormitory, Japanese Housing, Modern, Interiors, Indoors,"
+                                "Fonts Used: \"ShipporiMincho-Regular\""
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Furnishings, Inside the Home\" Map Chip & Tileset 15"
+                                "            \"ShipporiMincho-Medium\""
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "\"Underground Passage, Tunnel, Station Corridor, Modern,"
+                                "Copyright 2021 The Shippori Min Project Authors"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Japan\" Modern Japanese City Tileset [Rights Notice] (C)"
+                                "Nunoshise. (https://qlsddc.booth.pm/)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Grayfax software Dorapika Dot Map Materials: Modern Street"
+                                "Map Chip & Tileset 05"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Interior Edition [Rights Notice] (C) 2021 Pika's Game KR"
+                                "  \"Student Dormitory / Japanese Housing / Modern Interiors\""
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "School Tileset [Rights Notice] (C) Kokoro Reflections"
+                                "Map Chip & Tileset 15"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "SERIALGAMES City You Want to Live In Tileset [Rights Notice]"
+                                "  \"Underground Passage / Tunnel / Station / Modern Japan\""
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(C) 2022 SERIALGAMES Inc. Dot Art World Park Tileset"
+                                "Modern Japanese City Tileset"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Japanese Park Tileset http://yms.main.jp"
+                                "[Rights Notice] (C) Grayfax software"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "pixartworld@gmail.com Yowapiyo Map Chip Material Collection"
+                                "Dorapika Dot Map Materials: Modern Street Interior Edition"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "[Events & Arrows] hapiposyuna (https://x.com/hapiposyuna)"
+                                "[Rights Notice] (C) 2021 Pika's Game"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "KR School Tileset"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "[Rights Notice] (C) Kokoro Reflections"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "SERIALGAMES City You Want to Live In Tileset"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "[Rights Notice] (C) 2022 SERIALGAMES Inc."
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Dot Art World  Park Tileset  Japanese Park Tileset"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "http://yms.main.jp"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "pixartworld@gmail.com"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Yowapiyo Map Chip Material Collection [Events & Arrows]"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "hapiposyuna (https://x.com/hapiposyuna)"
                             ]
                         },
                         {
@@ -1547,112 +1610,161 @@
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://noir-et-blanc-patisserie.amebaownd.com) MZ Version"
+                                "  (https://noir-et-blanc-patisserie.amebaownd.com)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Window Skin Kekee (http://kekeelabo.com) Shitsudo Kei"
+                                "MZ Version Window Skin"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://shitsudok.theblog.me) DarkPlasma"
+                                "Kekee (http://kekeelabo.com)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://elleonard.github.io/DarkPlasma-MZ-Plugins/)"
+                                "Shitsudo Kei (https://shitsudok.theblog.me)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "N-zo-(https://x.com/nz_prism Triacontane"
+                                "DarkPlasma"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://triacontane.blogspot.com) mattuup"
+                                "  (https://elleonard.github.io/DarkPlasma-MZ-Plugins/)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://x.com/mattuup) Lulu's Church"
+                                "N-zo- (https://x.com/nz_prism)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://nine-yusha.com/) NUUN"
+                                "Triacontane (https://triacontane.blogspot.com)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://github.com/nuun888/MZ) Iced Tomato Bazooka"
+                                "mattuup (https://x.com/mattuup)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(https://icedtomato.booth.pm/items/4372513) Music: Maou"
+                                "Lulu's Church (https://nine-yusha.com/)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Damashii Sound Effects: Pocket Sound –"
+                                "NUUN (https://github.com/nuun888/MZ)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "https://pocket-se.info/ Voice Materials: OtoLogic Free BGM &"
+                                "Iced Tomato Bazooka"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Music Materials MusMus (https://musmus.main.jp) Site Name:"
+                                "  (https://icedtomato.booth.pm/items/4372513)"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "On-Jin ~Otohito～ ■ Site Address: https://on-jin.com/"
+                                "Music: Maou Damashii"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "Tonbi@Tonbijima Koubou (tonbi.jp) GY. Materials"
+                                "Sound Effects: Pocket Sound - https://pocket-se.info/"
                             ]
                         },
                         {
                             "code": 405,
                             "indent": 0,
                             "parameters": [
-                                "(http://gymaterials.jp/) Okojo Comet Thank you for playing"
+                                "Voice Materials: OtoLogic"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Free BGM & Music Materials: MusMus (https://musmus.main.jp)"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Site Name: On-Jin ~Otojin~  Site URL: https://on-jin.com/"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Tonbi@Tobishima Koubou (tonbi.jp)"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "GY. Materials (http://gymaterials.jp/)"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "Okojo Comet"
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                ""
+                            ]
+                        },
+                        {
+                            "code": 405,
+                            "indent": 0,
+                            "parameters": [
+                                "               Thank you for playing"
                             ]
                         },
                         {

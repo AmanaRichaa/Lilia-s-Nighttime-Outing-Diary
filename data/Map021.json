@@ -3948,7 +3948,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -3987,7 +3987,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -4320,7 +4320,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -4359,7 +4359,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -4692,7 +4692,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -4731,7 +4731,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -5064,7 +5064,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -5103,7 +5103,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -5436,7 +5436,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -5475,7 +5475,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -5808,7 +5808,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                                "\\F[h13](Ahh, someone could run into me at any moment...)"
                             ],
                             "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
@@ -5847,7 +5847,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                                "\\F[h5](Ahh, wait, wait, wait!)"
                             ],
                             "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
                         },
@@ -7716,7 +7716,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p12]M-Maybe I'll take them off, just for a second..."
+                                "\\F[p12]M-Maybe I'll take it off, just for a second..."
                             ],
                             "_original": "\\F[p12]い、一瞬だけ脱いでみようかな・・・。"
                         },
@@ -8015,7 +8015,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Hah... hah... B-But it feels so liberating...♡"
+                                "Hah... hah... B-But it feels so liberating..."
                             ],
                             "_original": "はぁー、はぁー。で、でもすごい開放感っ・・・。"
                         },
@@ -8035,7 +8035,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "I can feel the wind all over my body...♡"
+                                "I can feel the wind all over my body..."
                             ],
                             "_original": "風を全身で感じちゃうっ・・・。"
                         },
@@ -8055,7 +8055,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "The sound of my heartbeat is echoing all the way up into my\nhead...♡"
+                                "The sound of my heartbeat is echoing all the way up into my\nhead..."
                             ],
                             "_original": "心臓の音が頭の中まで響いてくる・・・。"
                         },
@@ -8546,7 +8546,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Lilia catches her breath and looks around."
+                                "Lilia caught her breath and looked around."
                             ],
                             "_original": "リリアは一息つき、周りを見渡す。"
                         },

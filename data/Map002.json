@@ -2631,7 +2631,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]This is Akari Ooi. We're always competing over test scores."
+                                "\\F[8]This was Akari Ooi. She and Lilia were always competing over\ntest scores."
                             ],
                             "_original": "\\F[8]この子は大井あかね。いつもテストの点数勝負をしている。"
                         },
@@ -4566,7 +4566,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（Haah...）"
+                                "(Haah...)"
                             ],
                             "_original": "（はぁ・・・）"
                         },
@@ -4586,7 +4586,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（Why did I do something like that yesterday...?）"
+                                "(Why did I do something like that yesterday...?)"
                             ],
                             "_original": "（昨日はなんであんなことを・・・。）"
                         },
@@ -4625,7 +4625,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（Now that I think about it calmly, that was a seriously\ncrazy thing to do...）"
+                                "(Now that I think about it calmly, that was a seriously\ncrazy thing to do...)"
                             ],
                             "_original": "（冷静になって考えると、とんでもないことしてるよね・・・）"
                         },
@@ -4665,7 +4665,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（And if I'd kept masturbating like that yesterday...）"
+                                "(And if I'd kept masturbating like that yesterday...)"
                             ],
                             "_original": "（それに昨日あのままオナニーしてたら・・・）"
                         },
@@ -4814,7 +4814,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（Ugh, no no. I was spacing out.）"
+                                "(Ugh, no no. I was spacing out.)"
                             ],
                             "_original": "（あー、だめだめ。ぼーっとしてた。）"
                         },
@@ -4834,7 +4834,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（I need to snap out of it. My test score dropped last week\ntoo, so I have to focus in class.）"
+                                "(I need to snap out of it. My test score dropped last week\ntoo, so I have to focus in class.)"
                             ],
                             "_original": "（切り替えないと。先週のテストの点数も落ちてたし授業に集中\nしないと）"
                         },
@@ -5841,7 +5841,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(She looked like she had an upset stomach... This might take\na while...?)"
+                                "(They looked like they had an upset stomach... This might\ntake a while...?)"
                             ],
                             "_original": "（お腹いたそうだったな・・・。長くなるかも・・・？）"
                         },
