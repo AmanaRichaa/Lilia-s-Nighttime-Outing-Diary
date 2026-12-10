@@ -246,7 +246,7 @@
             "volume": 90
         },
         {
-            "name": "Run",
+            "name": "run",
             "pan": 0,
             "pitch": 100,
             "volume": 90
@@ -452,11 +452,11 @@
         "basic": [
             "Level",
             "Lv",
-            "ＨＰ",
             "HP",
-            "ＭＰ",
+            "HP",
             "MP",
-            "ＴＰ",
+            "MP",
+            "TP",
             "TP",
             "EXP",
             "EXP"

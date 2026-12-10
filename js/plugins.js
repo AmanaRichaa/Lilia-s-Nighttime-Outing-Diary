@@ -330,4 +330,22 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "Lilia_TextDisplayFix",
+  "status": true,
+  "description": "Display fix for translated text: message/backlog/scroll wrapping, choice obstacle avoidance, menu & single-line fit.",
+  "parameters": {
+    "enableMessageWrap": "true",
+    "explicitNewlineMode": "sentence",
+    "messageRightMargin": "6",
+    "avoidWidows": "true",
+    "enableBacklogWrap": "true",
+    "enableScrollTextWrap": "true",
+    "enableChoiceObstacleAvoidance": "true",
+    "enableMenuInfoLayoutFix": "true",
+    "enableSingleLineDrawTextFix": "true",
+    "maxSingleLineCompression": "1.25",
+    "minFontScale": "0.60",
+    "tildeRenderSubstitution": "none"
+  }
 }];

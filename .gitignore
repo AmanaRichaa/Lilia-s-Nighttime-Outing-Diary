@@ -62,3 +62,9 @@ BSXScript_*
 # END DazedTL portable translation settings
 
 # Images
+
+# DazedTL selected image patches
+!/img/
+!/img/pictures/
+!/img/pictures/back/
+!/img/pictures/back/settei.png_
