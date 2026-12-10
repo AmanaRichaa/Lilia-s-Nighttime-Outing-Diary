@@ -12,159 +12,207 @@
     {
         "id": 2,
         "expanded": true,
-        "name": "教室",
+        "name": "Classroom",
         "order": 4,
         "parentId": 6,
         "scrollX": 802.2857142857142,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "教室"
+        }
     },
     {
         "id": 3,
         "expanded": true,
-        "name": "教室(放課後）",
+        "name": "Classroom (After School)",
         "order": 5,
         "parentId": 2,
         "scrollX": 649.3333333333334,
         "scrollY": 591.3333333333334,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "教室(放課後）"
+        }
     },
     {
         "id": 4,
         "expanded": true,
-        "name": "電車内",
+        "name": "Inside Train",
         "order": 9,
         "parentId": 10,
         "scrollX": 802.2857142857142,
         "scrollY": 493.71428571428567,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "電車内"
+        }
     },
     {
         "id": 5,
         "expanded": true,
-        "name": "学校１",
+        "name": "School 1",
         "order": 2,
         "parentId": 1,
         "scrollX": 670,
         "scrollY": 626,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校１"
+        }
     },
     {
         "id": 6,
         "expanded": true,
-        "name": "学校廊下",
+        "name": "School Hallway",
         "order": 3,
         "parentId": 5,
         "scrollX": 889.3333333333334,
         "scrollY": 633.3333333333334,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校廊下"
+        }
     },
     {
         "id": 7,
         "expanded": false,
-        "name": "正門",
+        "name": "Main Gate",
         "order": 6,
         "parentId": 2,
         "scrollX": 532.9090909090909,
         "scrollY": 448.90909090909093,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "正門"
+        }
     },
     {
         "id": 8,
         "expanded": true,
-        "name": "自室",
+        "name": "My Room",
         "order": 23,
         "parentId": 24,
         "scrollX": 799.7142857142857,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "自室"
+        }
     },
     {
         "id": 9,
         "expanded": false,
-        "name": "あかり家",
+        "name": "Akari's House",
         "order": 16,
         "parentId": 25,
         "scrollX": 802.2857142857142,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "あかり家"
+        }
     },
     {
         "id": 10,
         "expanded": true,
-        "name": "駅のホーム",
+        "name": "Station Platform",
         "order": 7,
         "parentId": 5,
         "scrollX": 680.6666666666666,
         "scrollY": 598,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "駅のホーム"
+        }
     },
     {
         "id": 11,
         "expanded": false,
-        "name": "電車内（BAD）",
+        "name": "Inside Train (BAD)",
         "order": 10,
         "parentId": 4,
         "scrollX": 796.2857142857142,
         "scrollY": 598.2857142857142,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "電車内（BAD）"
+        }
     },
     {
         "id": 12,
         "expanded": true,
-        "name": "トイレ（BAD）",
+        "name": "Restroom (BAD)",
         "order": 12,
         "parentId": 10,
         "scrollX": 802.2857142857142,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "トイレ（BAD）"
+        }
     },
     {
         "id": 13,
         "expanded": true,
-        "name": "電車内(day4)",
+        "name": "Inside Train (Day 4)",
         "order": 11,
         "parentId": 4,
         "scrollX": 670,
         "scrollY": 598,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "電車内(day4)"
+        }
     },
     {
         "id": 14,
         "expanded": true,
-        "name": "公園・夜",
+        "name": "Park - Night",
         "order": 20,
         "parentId": 17,
         "scrollX": 802.2857142857142,
-        "scrollY": 548.5714285714286
+        "scrollY": 548.5714285714286,
+        "_original": {
+            "name": "公園・夜"
+        }
     },
     {
         "id": 15,
         "expanded": true,
-        "name": "コンビニ（バックヤード）",
+        "name": "Convenience Store (Back Room)",
         "order": 15,
         "parentId": 25,
         "scrollX": 802.2857142857142,
-        "scrollY": 594.8571428571428
+        "scrollY": 594.8571428571428,
+        "_original": {
+            "name": "コンビニ（バックヤード）"
+        }
     },
     {
         "id": 16,
         "expanded": true,
-        "name": "住宅街(BAD)",
+        "name": "Residential Area (BAD)",
         "order": 18,
         "parentId": 21,
         "scrollX": 813.4285714285713,
         "scrollY": 548.5714285714286,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "住宅街(BAD)"
+        }
     },
     {
         "id": 17,
         "expanded": true,
-        "name": "駅前住宅街",
+        "name": "Residential Area by the Station",
         "order": 13,
         "parentId": 10,
         "scrollX": 1091.142857142857,
-        "scrollY": 927.4285714285713
+        "scrollY": 927.4285714285713,
+        "_original": {
+            "name": "駅前住宅街"
+        }
     },
     {
         "id": 18,
@@ -179,70 +227,91 @@
     {
         "id": 19,
         "expanded": false,
-        "name": "回想",
+        "name": "Recollection",
         "order": 25,
         "parentId": 18,
         "scrollX": 799.7142857142857,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "回想"
+        }
     },
     {
         "id": 20,
         "expanded": false,
-        "name": "駅ホーム",
+        "name": "Station Platform",
         "order": 8,
         "parentId": 10,
         "scrollX": 799.7142857142857,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "駅ホーム"
+        }
     },
     {
         "id": 21,
         "expanded": true,
-        "name": "住宅街",
+        "name": "Residential Area",
         "order": 17,
         "parentId": 17,
         "scrollX": 813.4285714285713,
         "scrollY": 548.5714285714286,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "住宅街"
+        }
     },
     {
         "id": 22,
         "expanded": true,
-        "name": "集合団地",
+        "name": "Apartment Complex",
         "order": 21,
         "parentId": 17,
         "scrollX": 813.4285714285713,
         "scrollY": 596.5714285714286,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "集合団地"
+        }
     },
     {
         "id": 23,
         "expanded": false,
-        "name": "BAD家",
+        "name": "BAD House",
         "order": 19,
         "parentId": 16,
         "scrollX": 799.7142857142857,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "BAD家"
+        }
     },
     {
         "id": 24,
         "expanded": true,
-        "name": "トイレ",
+        "name": "Restroom",
         "order": 22,
         "parentId": 22,
         "scrollX": 799.7142857142857,
         "scrollY": 507.4285714285714,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "トイレ"
+        }
     },
     {
         "id": 25,
         "expanded": true,
-        "name": "コンビニ",
+        "name": "Convenience Store",
         "order": 14,
         "parentId": 17,
         "scrollX": 802.2857142857142,
-        "scrollY": 493.71428571428567
+        "scrollY": 493.71428571428567,
+        "_original": {
+            "name": "コンビニ"
+        }
     }
 ]

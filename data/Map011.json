@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "電車内",
+    "displayName": "Inside Train",
     "encounterList": [],
     "encounterStep": 30,
     "height": 14,
@@ -2661,8 +2661,9 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
@@ -2679,15 +2680,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]（・・・・お、おしっこしたいかも。）"
-                            ]
+                                "\\F[14]（...I... I kinda need to pee.）"
+                            ],
+                            "_original": "\\F[14]（・・・・お、おしっこしたいかも。）"
                         },
                         {
                             "code": 101,
@@ -2704,8 +2707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]さっき飲んだココアのせいかリリアに尿意が迫っていた。"
-                            ]
+                                "\\F[14]Maybe it was the cocoa she drank earlier, but Lilia felt the\nurge coming on."
+                            ],
+                            "_original": "\\F[14]さっき飲んだココアのせいかリリアに尿意が迫っていた。"
                         },
                         {
                             "code": 101,
@@ -2715,15 +2719,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]あと２駅でつくから５分くらい・・・。"
-                            ]
+                                "\\F[9]It's two more stops, so about five minutes..."
+                            ],
+                            "_original": "\\F[9]あと２駅でつくから５分くらい・・・。"
                         },
                         {
                             "code": 101,
@@ -2740,8 +2746,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]路線図を見て確認する。"
-                            ]
+                                "\\F[9]She checked the route map to make sure."
+                            ],
+                            "_original": "\\F[9]路線図を見て確認する。"
                         },
                         {
                             "code": 101,
@@ -2751,15 +2758,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]それぐらいなら大丈夫かな・・・。"
-                            ]
+                                "\\F[9]I can probably hold it that long..."
+                            ],
+                            "_original": "\\F[9]それぐらいなら大丈夫かな・・・。"
                         },
                         {
                             "code": 221,
@@ -2798,15 +2807,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]よ、よし。早くトイレにいこう。"
-                            ]
+                                "\\F[9]O-okay. Let's hurry to the restroom."
+                            ],
+                            "_original": "\\F[9]よ、よし。早くトイレにいこう。"
                         },
                         {
                             "code": 121,
@@ -3156,15 +3167,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっぱり５時前は帰宅ラッシュの前だし、空いてるね～"
-                            ]
+                                "Yeah, before five it's totally before the evening rush, so\nit's nice and empty～"
+                            ],
+                            "_original": "やっぱり５時前は帰宅ラッシュの前だし、空いてるね～"
                         },
                         {
                             "code": 101,
@@ -3174,15 +3187,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]うん。この時間帯だと人少ないから快適だよ。"
-                            ]
+                                "\\F[2]Yeah. There's hardly anyone at this hour, so it's comfy."
+                            ],
+                            "_original": "\\F[2]うん。この時間帯だと人少ないから快適だよ。"
                         },
                         {
                             "code": 101,
@@ -3192,15 +3207,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]いいな～、私の帰宅部にすればよかった。"
-                            ]
+                                "\\F[2]Lucky～ I should've joined the Go-Home Club too."
+                            ],
+                            "_original": "\\F[2]いいな～、私の帰宅部にすればよかった。"
                         },
                         {
                             "code": 101,
@@ -3210,15 +3227,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]まあまあ、部活してる方が内申点高くなるっていうし。"
-                            ]
+                                "\\F[5]Come on, they say doing a club looks better on your school\nrecord."
+                            ],
+                            "_original": "\\F[5]まあまあ、部活してる方が内申点高くなるっていうし。"
                         },
                         {
                             "code": 101,
@@ -3228,15 +3247,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]あかりちゃんは水泳部だよね。夏は気持ちよさそう。"
-                            ]
+                                "\\F[5]You're in the Swimming Club, right, Akari-chan? Summer must\nfeel great."
+                            ],
+                            "_original": "\\F[5]あかりちゃんは水泳部だよね。夏は気持ちよさそう。"
                         },
                         {
                             "code": 101,
@@ -3246,15 +3267,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]うーん。ホントに暑いときはプールの水もぬるいからね～"
-                            ]
+                                "\\F[5]Hmm. When it's really hot, the pool water gets lukewarm too,\nyou know～"
+                            ],
+                            "_original": "\\F[5]うーん。ホントに暑いときはプールの水もぬるいからね～"
                         },
                         {
                             "code": 101,
@@ -3264,15 +3287,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]あはは、そうなんだ。"
-                            ]
+                                "\\F[5]Ahaha, is that so."
+                            ],
+                            "_original": "\\F[5]あはは、そうなんだ。"
                         },
                         {
                             "code": 221,
@@ -3299,15 +3324,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、そういえばさ～、リリアこれ見てよ。"
-                            ]
+                                "Oh, that reminds me～ Lilia, check this out."
+                            ],
+                            "_original": "あ、そういえばさ～、リリアこれ見てよ。"
                         },
                         {
                             "code": 101,
@@ -3317,15 +3344,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]ん？どうしたの。"
-                            ]
+                                "\\F[8]Hm? What is it?"
+                            ],
+                            "_original": "\\F[8]ん？どうしたの。"
                         },
                         {
                             "code": 101,
@@ -3335,15 +3364,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]私の推しの配信者がね、最近エロ路線に切り替えてさ～"
-                            ]
+                                "\\F[8]So this streamer I'm into switched to a sexy direction\nlately～"
+                            ],
+                            "_original": "\\F[8]私の推しの配信者がね、最近エロ路線に切り替えてさ～"
                         },
                         {
                             "code": 101,
@@ -3353,22 +3384,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]昨日のタイトル見てこれ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「露出散歩中～」だって、なにこれＡＶ？"
-                            ]
+                                "\\F[8]Just look at yesterday's title. \"Out on an Exhibitionist\nWalk～,\" it says. What is this, a porno?"
+                            ],
+                            "_original": "\\F[8]昨日のタイトル見てこれ。\n「露出散歩中～」だって、なにこれＡＶ？"
                         },
                         {
                             "code": 101,
@@ -3378,15 +3404,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[12]あ、あはは・・・"
-                            ]
+                                "\\F[12]A-ahaha..."
+                            ],
+                            "_original": "\\F[12]あ、あはは・・・"
                         },
                         {
                             "code": 101,
@@ -3403,8 +3431,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あかりはリリアにスマホを手渡し画面を見せる。"
-                            ]
+                                "Akari handed her phone to Lilia and showed her the screen."
+                            ],
+                            "_original": "あかりはリリアにスマホを手渡し画面を見せる。"
                         },
                         {
                             "code": 101,
@@ -3414,22 +3443,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]（うわぁ、この女の人コートだけってこと？すごく丈短いけど"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・・・）"
-                            ]
+                                "\\F[6](Whoa, so this woman's wearing nothing but a coat? And it's\nsuper short...)"
+                            ],
+                            "_original": "\\F[6]（うわぁ、この女の人コートだけってこと？すごく丈短いけど\n・・・）"
                         },
                         {
                             "code": 230,
@@ -3446,22 +3470,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]今は男受け狙ってエロ系ばっか。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "前のゲーム配信の方が好きだったのに。"
-                            ]
+                                "\\F[6]Now it's all this sexy stuff to pander to guys. I liked her\nold gaming streams way better."
+                            ],
+                            "_original": "\\F[6]今は男受け狙ってエロ系ばっか。\n前のゲーム配信の方が好きだったのに。"
                         },
                         {
                             "code": 101,
@@ -3471,15 +3490,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]リリアはおすすめの配信者とかいない？"
-                            ]
+                                "\\F[6]Lilia, isn't there a streamer you'd recommend?"
+                            ],
+                            "_original": "\\F[6]リリアはおすすめの配信者とかいない？"
                         },
                         {
                             "code": 101,
@@ -3489,8 +3510,9 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
@@ -3507,15 +3529,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]聞いてる？"
-                            ]
+                                "\\F[14]Are you listening?"
+                            ],
+                            "_original": "\\F[14]聞いてる？"
                         },
                         {
                             "code": 101,
@@ -3525,15 +3549,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]あっ、ごめん。"
-                            ]
+                                "\\F[8]Oh, sorry."
+                            ],
+                            "_original": "\\F[8]あっ、ごめん。"
                         },
                         {
                             "code": 101,
@@ -3543,15 +3569,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[4]私、よく見るのはごはんの動画とかゲームの攻略動画だし・・・"
-                            ]
+                                "\\F[4]The stuff I usually watch is like food videos and game\nwalkthroughs, so..."
+                            ],
+                            "_original": "\\F[4]私、よく見るのはごはんの動画とかゲームの攻略動画だし・・・"
                         },
                         {
                             "code": 101,
@@ -3561,15 +3589,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[4]ま、だよね～。昨日は何見たの？"
-                            ]
+                                "\\F[4]Well, yeah, figures～ What'd you watch yesterday?"
+                            ],
+                            "_original": "\\F[4]ま、だよね～。昨日は何見たの？"
                         },
                         {
                             "code": 101,
@@ -3579,15 +3609,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]（き、昨日・・・。覚えてない・・・。）"
-                            ]
+                                "\\F[14](Y-yesterday... I don't remember...)"
+                            ],
+                            "_original": "\\F[14]（き、昨日・・・。覚えてない・・・。）"
                         },
                         {
                             "code": 101,
@@ -3597,15 +3629,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[12]えっと、昨日は・・・"
-                            ]
+                                "\\F[12]Um, yesterday was..."
+                            ],
+                            "_original": "\\F[12]えっと、昨日は・・・"
                         },
                         {
                             "code": 101,
@@ -3615,15 +3649,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[12]き、巨大チャーハンとか？"
-                            ]
+                                "\\F[12]A-a giant fried rice or something?"
+                            ],
+                            "_original": "\\F[12]き、巨大チャーハンとか？"
                         },
                         {
                             "code": 101,
@@ -3633,15 +3669,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[12]なんで疑問形？"
-                            ]
+                                "\\F[12]Why are you asking me?"
+                            ],
+                            "_original": "\\F[12]なんで疑問形？"
                         },
                         {
                             "code": 101,
@@ -3658,8 +3696,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "たわいもない雑談をしてリリアたちは駅を降りた。"
-                            ]
+                                "Chatting about nothing in particular, Lilia and the others\ngot off at the station."
+                            ],
+                            "_original": "たわいもない雑談をしてリリアたちは駅を降りた。"
                         },
                         {
                             "code": 251,
@@ -3867,15 +3906,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p1]（うん。やっぱりこの時間帯だと人が少ないね。）"
-                            ]
+                                "\\F[p1](Mm. Yeah, there's hardly anyone around at this hour.)"
+                            ],
+                            "_original": "\\F[p1]（うん。やっぱりこの時間帯だと人が少ないね。）"
                         },
                         {
                             "code": 101,
@@ -3885,15 +3926,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p1]（席は空いてるけど、座るのはちょっと・・・かな。）"
-                            ]
+                                "\\F[p1](There are empty seats, but sitting down feels a little...\niffy.)"
+                            ],
+                            "_original": "\\F[p1]（席は空いてるけど、座るのはちょっと・・・かな。）"
                         },
                         {
                             "code": 101,
@@ -3903,28 +3946,34 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どこに乗ろう？"
-                            ]
+                                "Where should I get on?"
+                            ],
+                            "_original": "どこに乗ろう？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "扉付近に乗る",
-                                    "奥側に乗る"
+                                    "Stand near the door",
+                                    "Stand in the back"
                                 ],
                                 -1,
                                 -1,
                                 1,
                                 1
+                            ],
+                            "_original": [
+                                "扉付近に乗る",
+                                "奥側に乗る"
                             ]
                         },
                         {

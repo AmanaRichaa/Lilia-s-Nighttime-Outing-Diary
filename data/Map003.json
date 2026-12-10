@@ -2410,22 +2410,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]（うぅ・・・、いつも勝ってるからこんな内容の勝負受けるんじゃ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なかった・・・）"
-                            ]
+                                "\\F[6](Ugh... I always win, so I never should've taken a bet with\nstakes like this...)"
+                            ],
+                            "_original": "\\F[6]（うぅ・・・、いつも勝ってるからこんな内容の勝負受けるんじゃ\nなかった・・・）"
                         },
                         {
                             "code": 101,
@@ -2435,22 +2430,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]（いつもの罰ゲームは普通にジュースとかお菓子おごるぐらいだっ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "たのに・・・）"
-                            ]
+                                "\\F[6](The usual forfeit was just buying juice or snacks or\nsomething...)"
+                            ],
+                            "_original": "\\F[6]（いつもの罰ゲームは普通にジュースとかお菓子おごるぐらいだっ\nたのに・・・）"
                         },
                         {
                             "code": 101,
@@ -2460,22 +2450,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]（まあ、いつまでも落ち込んでてもしょうがないし、早く帰って"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おいしいものでも食べよう。）"
-                            ]
+                                "\\F[5](Well, there's no point moping about it forever. Let's just\nhurry home and eat something good.)"
+                            ],
+                            "_original": "\\F[5]（まあ、いつまでも落ち込んでてもしょうがないし、早く帰って\nおいしいものでも食べよう。）"
                         },
                         {
                             "code": 121,
@@ -2707,15 +2692,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "学級日誌めんどくさい～"
-                            ]
+                                "Ugh, the class journal is such a pain～"
+                            ],
+                            "_original": "学級日誌めんどくさい～"
                         },
                         {
                             "code": 101,
@@ -2725,15 +2712,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]あはは・・・、がんばってね。"
-                            ]
+                                "\\F[5]Ahaha... good luck with that."
+                            ],
+                            "_original": "\\F[5]あはは・・・、がんばってね。"
                         },
                         {
                             "code": 0,
@@ -4579,15 +4568,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子生徒"
-                            ]
+                                "Male Classmate"
+                            ],
+                            "_original": "男子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やべっ、部活に遅れるっ。"
-                            ]
+                                "Crap, I'm gonna be late for club!"
+                            ],
+                            "_original": "やべっ、部活に遅れるっ。"
                         },
                         {
                             "code": 0,
@@ -5095,8 +5086,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "今日の授業が全部終わり帰宅の準備をしていた。"
-                            ]
+                                "All the day's classes were over, and Lilia was getting ready\nto head home."
+                            ],
+                            "_original": "今日の授業が全部終わり帰宅の準備をしていた。"
                         },
                         {
                             "code": 101,
@@ -5106,15 +5098,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6](はぁー・・・、今日はどっと疲れた気がする・・・。）"
-                            ]
+                                "\\F[6](Haah... I feel completely drained today...)"
+                            ],
+                            "_original": "\\F[6](はぁー・・・、今日はどっと疲れた気がする・・・。）"
                         },
                         {
                             "code": 230,
@@ -5131,15 +5125,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[6]リリア～、今日部活ないから一緒に帰ろ。"
-                            ]
+                                "\\F[6]Lilia～, I don't have club today, so let's walk home\ntogether."
+                            ],
+                            "_original": "\\F[6]リリア～、今日部活ないから一緒に帰ろ。"
                         },
                         {
                             "code": 213,
@@ -5196,15 +5192,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]あっ、うん、いいよ。"
-                            ]
+                                "\\F[8]Oh, yeah, sure."
+                            ],
+                            "_original": "\\F[8]あっ、うん、いいよ。"
                         },
                         {
                             "code": 101,
@@ -5221,8 +5219,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]そのまま二人は一緒に帰りの電車に乗った。"
-                            ]
+                                "\\F[8]And so the two of them boarded the train home together."
+                            ],
+                            "_original": "\\F[8]そのまま二人は一緒に帰りの電車に乗った。"
                         },
                         {
                             "code": 230,
@@ -5393,15 +5392,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子生徒"
-                            ]
+                                "Male Classmate"
+                            ],
+                            "_original": "男子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えーっと、何をおいていけばいいんだっけ？"
-                            ]
+                                "Uh, what was I supposed to drop off again?"
+                            ],
+                            "_original": "えーっと、何をおいていけばいいんだっけ？"
                         },
                         {
                             "code": 0,
@@ -5471,15 +5472,17 @@
                                 0,
                                 0,
                                 2,
-                                "男子生徒"
-                            ]
+                                "Male Classmate"
+                            ],
+                            "_original": "男子生徒"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、赤点だった。かあちゃんにキレられる・・・。"
-                            ]
+                                "Ugh, I failed. My mom's gonna kill me..."
+                            ],
+                            "_original": "あ、赤点だった。かあちゃんにキレられる・・・。"
                         },
                         {
                             "code": 0,
@@ -5600,15 +5603,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "またテスト天霧と大井がツートップだったらしいぜ。"
-                            ]
+                                "Oh yeah, in that test Amagiri and Ooi were the top two\nagain, apparently."
+                            ],
+                            "_original": "またテスト天霧と大井がツートップだったらしいぜ。"
                         },
                         {
                             "code": 101,
@@ -5618,15 +5623,17 @@
                                 0,
                                 0,
                                 2,
-                                "田中"
-                            ]
+                                "Tanaka"
+                            ],
+                            "_original": "田中"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まじ？俺にも点分けてほしいわ。"
-                            ]
+                                "Seriously? I wish they'd share some of those points with me."
+                            ],
+                            "_original": "まじ？俺にも点分けてほしいわ。"
                         },
                         {
                             "code": 0,
@@ -5687,15 +5694,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ピーナッツはナッツじゃないらしいぜ。"
-                            ]
+                                "Apparently peanuts aren't actually nuts."
+                            ],
+                            "_original": "ピーナッツはナッツじゃないらしいぜ。"
                         },
                         {
                             "code": 101,
@@ -5705,15 +5714,17 @@
                                 0,
                                 0,
                                 2,
-                                "田中"
-                            ]
+                                "Tanaka"
+                            ],
+                            "_original": "田中"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へー。じゃあ何？"
-                            ]
+                                "Huh. So what are they?"
+                            ],
+                            "_original": "へー。じゃあ何？"
                         },
                         {
                             "code": 101,
@@ -5723,15 +5734,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "知らん。ネットに書いてただけ。"
-                            ]
+                                "Dunno. Just read it online."
+                            ],
+                            "_original": "知らん。ネットに書いてただけ。"
                         },
                         {
                             "code": 0,
@@ -5801,15 +5814,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "またテスト天霧と大井がツートップだったらしいぜ。"
-                            ]
+                                "Oh yeah, in that test Amagiri and Ooi were the top two\nagain, apparently."
+                            ],
+                            "_original": "またテスト天霧と大井がツートップだったらしいぜ。"
                         },
                         {
                             "code": 101,
@@ -5819,15 +5834,17 @@
                                 0,
                                 0,
                                 2,
-                                "田中"
-                            ]
+                                "Tanaka"
+                            ],
+                            "_original": "田中"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まじ？俺にも点分けてほしいわ。"
-                            ]
+                                "Seriously? I wish they'd share some of those points with me."
+                            ],
+                            "_original": "まじ？俺にも点分けてほしいわ。"
                         },
                         {
                             "code": 0,
@@ -5888,15 +5905,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ピーナッツはナッツじゃないらしいぜ。"
-                            ]
+                                "Apparently peanuts aren't actually nuts."
+                            ],
+                            "_original": "ピーナッツはナッツじゃないらしいぜ。"
                         },
                         {
                             "code": 101,
@@ -5906,15 +5925,17 @@
                                 0,
                                 0,
                                 2,
-                                "田中"
-                            ]
+                                "Tanaka"
+                            ],
+                            "_original": "田中"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へー。じゃあ何？"
-                            ]
+                                "Huh. So what are they?"
+                            ],
+                            "_original": "へー。じゃあ何？"
                         },
                         {
                             "code": 101,
@@ -5924,15 +5945,17 @@
                                 0,
                                 0,
                                 2,
-                                "中田"
-                            ]
+                                "Nakata"
+                            ],
+                            "_original": "中田"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "知らん。ネットに書いてただけ。"
-                            ]
+                                "Dunno. Just read it online."
+                            ],
+                            "_original": "知らん。ネットに書いてただけ。"
                         },
                         {
                             "code": 0,

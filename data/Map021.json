@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "住宅地",
+    "displayName": "Residential Area",
     "encounterList": [],
     "encounterStep": 30,
     "height": 22,
@@ -3580,15 +3580,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]・・・・。"
-                            ]
+                                "\\F[p9]......"
+                            ],
+                            "_original": "\\F[p9]・・・・。"
                         },
                         {
                             "code": 205,
@@ -3918,15 +3920,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -3936,69 +3940,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -4015,8 +3967,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -4033,15 +4045,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -4051,15 +4065,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -4069,15 +4085,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -4094,15 +4112,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -4280,15 +4292,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -4298,69 +4312,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -4377,8 +4339,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -4395,15 +4417,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -4413,15 +4437,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -4431,15 +4457,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -4456,15 +4484,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -4642,15 +4664,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -4660,69 +4684,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -4739,8 +4711,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -4757,15 +4789,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -4775,15 +4809,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -4793,15 +4829,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -4818,15 +4856,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -5004,15 +5036,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -5022,69 +5056,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -5101,8 +5083,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -5119,15 +5161,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -5137,15 +5181,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -5155,15 +5201,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -5180,15 +5228,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -5366,15 +5408,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -5384,69 +5428,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -5463,8 +5455,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -5481,15 +5533,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -5499,15 +5553,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -5517,15 +5573,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -5542,15 +5600,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -5728,15 +5780,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
-                            ]
+                                "\\F[h13]Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "\\F[h13]はぁっ♡はぁっ♡はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -5746,69 +5800,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h5]（あぁっ、待って待って待ってっ！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[h2]流石に駅前は人が多そうだし・・・。"
-                            ]
+                                "\\F[h13]（Ahh, someone could run into me at any moment...）"
+                            ],
+                            "_original": "\\F[h13]（あぁぁっ、い、いつ人と会ってもおかしくないのにっ・・・）"
                         },
                         {
                             "code": 101,
@@ -5825,8 +5827,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]この先の通りを電柱越しに覗いてみる。"
+                                "\\F[h13]Lilia's body kept trying to press forward, deeper in."
+                            ],
+                            "_original": "\\F[h13]さらに奥へと、リリアの身体は前に進もうとしていた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h5]（Ahh, wait, wait, wait!）"
+                            ],
+                            "_original": "\\F[h5]（あぁっ、待って待って待ってっ！）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]There are probably a lot of people around the station..."
+                            ],
+                            "_original": "\\F[h2]流石に駅前は人が多そうだし・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[h2]She peeked past a utility pole at the street up ahead."
+                            ],
+                            "_original": "\\F[h2]この先の通りを電柱越しに覗いてみる。"
                         },
                         {
                             "code": 230,
@@ -5843,15 +5905,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]・・・・・・・・・・。"
-                            ]
+                                "\\F[h2]..........."
+                            ],
+                            "_original": "\\F[h2]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -5861,15 +5925,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h2]だ、大丈夫そうかな・・・。"
-                            ]
+                                "\\F[h2]I-I think it's okay..."
+                            ],
+                            "_original": "\\F[h2]だ、大丈夫そうかな・・・。"
                         },
                         {
                             "code": 101,
@@ -5879,15 +5945,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
-                            ]
+                                "\\F[h10]Ah, just a little more, let me go just a little further!"
+                            ],
+                            "_original": "\\F[h10]あっ、あと少しだけっもうちょっとだけ行こうっ！"
                         },
                         {
                             "code": 101,
@@ -5904,15 +5972,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "まで行った。"
-                            ]
+                                "\\F[h10]Lilia made up her mind and made her way to the street in\nfront of the station, keeping to the shadows of utility\npoles and the gaps between houses as much as she could."
+                            ],
+                            "_original": "\\F[h10]リリアは決心しなるべく電柱の影や家の隙間を通って駅前の通り\nまで行った。"
                         },
                         {
                             "code": 201,
@@ -6085,15 +6147,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]・・・・。"
-                            ]
+                                "\\F[p9]......"
+                            ],
+                            "_original": "\\F[p9]・・・・。"
                         },
                         {
                             "code": 205,
@@ -6344,15 +6408,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]・・・・。"
-                            ]
+                                "\\F[p9]......"
+                            ],
+                            "_original": "\\F[p9]・・・・。"
                         },
                         {
                             "code": 205,
@@ -7338,15 +7404,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]・・・・。"
-                            ]
+                                "\\F[p8]......"
+                            ],
+                            "_original": "\\F[p8]・・・・。"
                         },
                         {
                             "code": 101,
@@ -7356,15 +7424,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]すごく静か・・・・。"
-                            ]
+                                "\\F[p8]It's so quiet..."
+                            ],
+                            "_original": "\\F[p8]すごく静か・・・・。"
                         },
                         {
                             "code": 205,
@@ -7638,15 +7708,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p12]い、一瞬だけ脱いでみようかな・・・。"
-                            ]
+                                "\\F[p12]M-Maybe I'll take them off, just for a second..."
+                            ],
+                            "_original": "\\F[p12]い、一瞬だけ脱いでみようかな・・・。"
                         },
                         {
                             "code": 101,
@@ -7663,8 +7735,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p12]リリアは震える手つきでボタンを外していった。"
-                            ]
+                                "\\F[p12]With trembling hands, Lilia undid the buttons one by one."
+                            ],
+                            "_original": "\\F[p12]リリアは震える手つきでボタンを外していった。"
                         },
                         {
                             "code": 242,
@@ -7750,15 +7823,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はっ、はっ、はっ！"
-                            ]
+                                "Hah, hah, hah!"
+                            ],
+                            "_original": "はっ、はっ、はっ！"
                         },
                         {
                             "code": 101,
@@ -7768,15 +7843,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こっ、こんなの、だめだめだめっ。普通じゃないっ！"
-                            ]
+                                "Th-This is so wrong, no, no, no! This isn't normal!"
+                            ],
+                            "_original": "こっ、こんなの、だめだめだめっ。普通じゃないっ！"
                         },
                         {
                             "code": 235,
@@ -7816,15 +7893,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すぐにパーカーを着れるようにしているが、自分が裸で外にいるこ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "とにひどく興奮した。"
-                            ]
+                                "She kept the hoodie ready to throw on at any second, but\nbeing outside naked thrilled her terribly."
+                            ],
+                            "_original": "すぐにパーカーを着れるようにしているが、自分が裸で外にいるこ\nとにひどく興奮した。"
                         },
                         {
                             "code": 101,
@@ -7834,15 +7905,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "もし、こんなところ見られたら・・・"
-                            ]
+                                "If someone saw me like this..."
+                            ],
+                            "_original": "もし、こんなところ見られたら・・・"
                         },
                         {
                             "code": 235,
@@ -7875,15 +7948,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "た、逮捕されちゃうかも・・・！"
-                            ]
+                                "I-I might get arrested...!"
+                            ],
+                            "_original": "た、逮捕されちゃうかも・・・！"
                         },
                         {
                             "code": 101,
@@ -7893,87 +7968,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それに男の人だったら、お、犯されちゃうかも・・・・！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "リリアは自分が見つかった時の妄想をして身体がさらに熱くなった・・"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "はぁー、はぁー。で、でもすごい開放感っ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "風を全身で感じちゃうっ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "心臓の音が頭の中まで響いてくる・・・。"
-                            ]
+                                "And if it were a man, I might get, um, r-raped...!"
+                            ],
+                            "_original": "それに男の人だったら、お、犯されちゃうかも・・・・！"
                         },
                         {
                             "code": 101,
@@ -7990,8 +7995,88 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "興奮がだんだん高まってきたその時。"
+                                "Lilia imagined what would happen if she were found, and her\nbody grew even hotter..."
+                            ],
+                            "_original": "リリアは自分が見つかった時の妄想をして身体がさらに熱くなった・・"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Hah... hah... B-But it feels so liberating...♡"
+                            ],
+                            "_original": "はぁー、はぁー。で、でもすごい開放感っ・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "I can feel the wind all over my body...♡"
+                            ],
+                            "_original": "風を全身で感じちゃうっ・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "The sound of my heartbeat is echoing all the way up into my\nhead...♡"
+                            ],
+                            "_original": "心臓の音が頭の中まで響いてくる・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Just as her excitement was building higher and higher."
+                            ],
+                            "_original": "興奮がだんだん高まってきたその時。"
                         },
                         {
                             "code": 251,
@@ -8032,8 +8117,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "タッタッタッ"
-                            ]
+                                "Tap tap tap"
+                            ],
+                            "_original": "タッタッタッ"
                         },
                         {
                             "code": 101,
@@ -8050,8 +8136,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "革靴で走っているのか、甲高い音が聞こえた。"
-                            ]
+                                "The sharp sound of someone running in leather shoes reached\nher."
+                            ],
+                            "_original": "革靴で走っているのか、甲高い音が聞こえた。"
                         },
                         {
                             "code": 246,
@@ -8068,15 +8155,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ッ！！！！"
-                            ]
+                                "Ngh!!!!"
+                            ],
+                            "_original": "ッ！！！！"
                         },
                         {
                             "code": 251,
@@ -8140,8 +8229,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアは急いでパーカーを閉じた。"
-                            ]
+                                "Lilia hurriedly pulled the hoodie closed."
+                            ],
+                            "_original": "リリアは急いでパーカーを閉じた。"
                         },
                         {
                             "code": 250,
@@ -8163,15 +8253,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（っ・・・・、ぁっ・・・・・。）"
-                            ]
+                                "(Ngh...... ah......)"
+                            ],
+                            "_original": "（っ・・・・、ぁっ・・・・・。）"
                         },
                         {
                             "code": 101,
@@ -8188,8 +8280,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアは思考が停止し、そのままの姿勢で立ち尽くしていた。"
-                            ]
+                                "Lilia's mind went blank, and she stood frozen in that exact\npose."
+                            ],
+                            "_original": "リリアは思考が停止し、そのままの姿勢で立ち尽くしていた。"
                         },
                         {
                             "code": 101,
@@ -8199,15 +8292,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "・・・・・・・・・・・・・・・・・・・・・・。"
-                            ]
+                                ".........."
+                            ],
+                            "_original": "・・・・・・・・・・・・・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -8217,15 +8312,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "・・・・・・・・・・・・・・・・・・・・・・。"
-                            ]
+                                ".........."
+                            ],
+                            "_original": "・・・・・・・・・・・・・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -8242,8 +8339,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "スーツ姿の男が通り過ぎた。"
-                            ]
+                                "A man in a suit passed by."
+                            ],
+                            "_original": "スーツ姿の男が通り過ぎた。"
                         },
                         {
                             "code": 251,
@@ -8265,15 +8363,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "よほど急いでいたのかリリアに目もくれることなく走り去っていっ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "た。"
-                            ]
+                                "He must have been in a real hurry, because he ran right past\nwithout so much as a glance at Lilia."
+                            ],
+                            "_original": "よほど急いでいたのかリリアに目もくれることなく走り去っていっ\nた。"
                         },
                         {
                             "code": 101,
@@ -8283,15 +8375,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あぁ・・、よ、よかった・・・・。"
-                            ]
+                                "Ahh... th-thank goodness..."
+                            ],
+                            "_original": "あぁ・・、よ、よかった・・・・。"
                         },
                         {
                             "code": 101,
@@ -8301,15 +8395,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い、今のすごく危なかった・・・・。"
-                            ]
+                                "Th-That was way too close..."
+                            ],
+                            "_original": "い、今のすごく危なかった・・・・。"
                         },
                         {
                             "code": 101,
@@ -8326,15 +8422,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアは流石にこれ以上は危険と判断したのかパーカーのボタン"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "を一つひとつ閉めていった。"
-                            ]
+                                "Deciding that any more than this really was too dangerous,\nLilia buttoned up the hoodie one button at a time."
+                            ],
+                            "_original": "リリアは流石にこれ以上は危険と判断したのかパーカーのボタン\nを一つひとつ閉めていった。"
                         },
                         {
                             "code": 221,
@@ -8456,8 +8546,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアは一息つき、周りを見渡す。"
-                            ]
+                                "Lilia catches her breath and looks around."
+                            ],
+                            "_original": "リリアは一息つき、周りを見渡す。"
                         },
                         {
                             "code": 101,
@@ -8467,15 +8558,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p3]ふぅ、これで一安心。"
-                            ]
+                                "\\F[p3]Phew, now I can relax for a sec."
+                            ],
+                            "_original": "\\F[p3]ふぅ、これで一安心。"
                         },
                         {
                             "code": 101,
@@ -8485,15 +8578,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p3]で、でも・・・。"
-                            ]
+                                "\\F[p3]B-but..."
+                            ],
+                            "_original": "\\F[p3]で、でも・・・。"
                         },
                         {
                             "code": 101,
@@ -8503,22 +8598,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]さっきの人全くこっちが気になる様子なかったけど、案外この格"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "好って普通な方なのかな？"
-                            ]
+                                "\\F[p8]That person just now didn't seem to pay me any attention at\nall... Maybe an outfit like this is actually pretty normal?"
+                            ],
+                            "_original": "\\F[p8]さっきの人全くこっちが気になる様子なかったけど、案外この格\n好って普通な方なのかな？"
                         },
                         {
                             "code": 101,
@@ -8528,22 +8618,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]都会だともっと露出すごいの見るし、これぐらいならあまり気に"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "するほどじゃないのかな・・・？"
-                            ]
+                                "\\F[p8]In the city you see people showing way more skin, so maybe\nthis isn't really anything to worry about...?"
+                            ],
+                            "_original": "\\F[p8]都会だともっと露出すごいの見るし、これぐらいならあまり気に\nするほどじゃないのかな・・・？"
                         },
                         {
                             "code": 101,
@@ -8560,15 +8645,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]通り過ぎた男はただ単に急いでいただけだが、リリアは都合のい"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "い解釈をし、このままもう少し進んでみることにした。"
-                            ]
+                                "\\F[p8]The man who passed by had simply been in a hurry, but Lilia\ntook it in the way that suited her and decided to go on a\nlittle further like this."
+                            ],
+                            "_original": "\\F[p8]通り過ぎた男はただ単に急いでいただけだが、リリアは都合のい\nい解釈をし、このままもう少し進んでみることにした。"
                         },
                         {
                             "code": 221,

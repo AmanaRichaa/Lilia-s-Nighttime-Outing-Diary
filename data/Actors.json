@@ -18,10 +18,13 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "天霧リリア",
+        "name": "Lilia Amagiri",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "天霧リリア"
+        }
     },
     {
         "id": 2,
@@ -41,10 +44,13 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "天霧リリア",
+        "name": "Lilia Amagiri",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "天霧リリア"
+        }
     },
     {
         "id": 3,
@@ -64,9 +70,12 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "天霧リリア",
+        "name": "Lilia Amagiri",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "天霧リリア"
+        }
     }
 ]

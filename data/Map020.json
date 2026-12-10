@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "駅改札口",
+    "displayName": "Station Ticket Gate",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -3028,15 +3028,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]と、トイレにいかないと・・・。"
-                            ]
+                                "\\F[14]Oh, I need to go to the bathroom..."
+                            ],
+                            "_original": "\\F[14]と、トイレにいかないと・・・。"
                         },
                         {
                             "code": 205,
@@ -3203,15 +3205,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]・・・・。"
-                            ]
+                                "\\F[p9]......"
+                            ],
+                            "_original": "\\F[p9]・・・・。"
                         },
                         {
                             "code": 205,
@@ -3789,15 +3793,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]あ、あれ・・・。こ、故障中・・・？"
-                            ]
+                                "\\F[9]Oh, h-huh...? O-out of order...?"
+                            ],
+                            "_original": "\\F[9]あ、あれ・・・。こ、故障中・・・？"
                         },
                         {
                             "code": 101,
@@ -3807,15 +3813,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]な、なんで今日に限って・・・。"
-                            ]
+                                "\\F[9]W-why today of all days..."
+                            ],
+                            "_original": "\\F[9]な、なんで今日に限って・・・。"
                         },
                         {
                             "code": 101,
@@ -3825,15 +3833,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]駅出たら住宅地だし、ここから近くのトイレは・・・"
-                            ]
+                                "\\F[9]It's all just houses once you leave the station, so the\nnearest restroom from here would be..."
+                            ],
+                            "_original": "\\F[9]駅出たら住宅地だし、ここから近くのトイレは・・・"
                         },
                         {
                             "code": 101,
@@ -3843,15 +3853,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]コンビニかな。"
-                            ]
+                                "\\F[9]A convenience store, maybe."
+                            ],
+                            "_original": "\\F[9]コンビニかな。"
                         },
                         {
                             "code": 101,
@@ -3861,15 +3873,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]な、なるべく急いでいこう。"
-                            ]
+                                "\\F[9]L-let's hurry there as fast as I can."
+                            ],
+                            "_original": "\\F[9]な、なるべく急いでいこう。"
                         },
                         {
                             "code": 121,
@@ -3999,15 +4013,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]こ、こっちは男子トイレ・・・"
-                            ]
+                                "\\F[14]Th-This is the men's restroom..."
+                            ],
+                            "_original": "\\F[14]こ、こっちは男子トイレ・・・"
                         },
                         {
                             "code": 205,
@@ -4099,15 +4115,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]こっちは男子トイレ。"
-                            ]
+                                "\\F[p9]This is the men's restroom."
+                            ],
+                            "_original": "\\F[p9]こっちは男子トイレ。"
                         },
                         {
                             "code": 205,

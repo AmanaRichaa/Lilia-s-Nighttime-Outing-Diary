@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "アパート",
+    "displayName": "Apartment",
     "encounterList": [],
     "encounterStep": 30,
     "height": 23,
@@ -4708,15 +4708,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]まだ帰れないよ・・・。"
-                            ]
+                                "\\F[p9]I can't go home yet..."
+                            ],
+                            "_original": "\\F[p9]まだ帰れないよ・・・。"
                         },
                         {
                             "code": 205,
@@ -4892,15 +4894,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]まだ帰れないよ・・・。"
-                            ]
+                                "\\F[p9]I can't go home yet..."
+                            ],
+                            "_original": "\\F[p9]まだ帰れないよ・・・。"
                         },
                         {
                             "code": 205,

@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "コンビニ",
+    "displayName": "Convenience Store",
     "encounterList": [],
     "encounterStep": 30,
     "height": 18,
@@ -2233,15 +2233,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あのねえ、余計な仕事させないでくれよ。"
-                            ]
+                                "Hey, come on, don't make extra work for me."
+                            ],
+                            "_original": "あのねえ、余計な仕事させないでくれよ。"
                         },
                         {
                             "code": 101,
@@ -2258,8 +2260,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "中年の店員がリリアを叱っていた。"
-                            ]
+                                "The middle-aged clerk was scolding Lilia."
+                            ],
+                            "_original": "中年の店員がリリアを叱っていた。"
                         },
                         {
                             "code": 101,
@@ -2269,15 +2272,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p7]・・・ご、ごめんなさい。"
-                            ]
+                                "\\F[p7]...I-I'm sorry."
+                            ],
+                            "_original": "\\F[p7]・・・ご、ごめんなさい。"
                         },
                         {
                             "code": 101,
@@ -2287,15 +2292,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p7]学生がこんな遊びしちゃだめだよ。"
-                            ]
+                                "\\F[p7]A student shouldn't be playing games like this."
+                            ],
+                            "_original": "\\F[p7]学生がこんな遊びしちゃだめだよ。"
                         },
                         {
                             "code": 101,
@@ -2305,15 +2312,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p7]とにかく親と学校に連絡するからね。"
-                            ]
+                                "\\F[p7]Anyway, I'm gonna contact your parents and your school."
+                            ],
+                            "_original": "\\F[p7]とにかく親と学校に連絡するからね。"
                         },
                         {
                             "code": 101,
@@ -2323,15 +2332,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]えっ・・・！そ、そんなっ！"
-                            ]
+                                "\\F[p10]What...?! N-no, please!"
+                            ],
+                            "_original": "\\F[p10]えっ・・・！そ、そんなっ！"
                         },
                         {
                             "code": 101,
@@ -2341,51 +2352,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]は、反省してますっ。もうしませんっ！だっ、だから・・・っ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p10]それだけはと懇願する。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p10]・・・・・。"
-                            ]
+                                "\\F[p10]I-I've learned my lesson. I won't do it again! S-so\nplease... not that."
+                            ],
+                            "_original": "\\F[p10]は、反省してますっ。もうしませんっ！だっ、だから・・・っ。"
                         },
                         {
                             "code": 101,
@@ -2402,8 +2379,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]店員はリリアの身体を舐めるように見る。"
-                            ]
+                                "\\F[p10]She begged him for that one thing."
+                            ],
+                            "_original": "\\F[p10]それだけはと懇願する。"
                         },
                         {
                             "code": 101,
@@ -2413,69 +2391,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]（えっ・・・、なんか視線がっ・・・。）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p8]・・・・・・・・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p8]君、えっち好きなんでしょ？。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p10]えっ・・・・？"
-                            ]
+                                "\\F[p10]....."
+                            ],
+                            "_original": "\\F[p10]・・・・・。"
                         },
                         {
                             "code": 101,
@@ -2492,8 +2418,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]予想外の言葉に耳を疑ってしまった。"
-                            ]
+                                "\\F[p8]The clerk ran his eyes over Lilia's body like he was licking\nit."
+                            ],
+                            "_original": "\\F[p8]店員はリリアの身体を舐めるように見る。"
                         },
                         {
                             "code": 101,
@@ -2503,22 +2430,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]さっきからえっちな太もも見せつけられて、僕のチンポがパンパ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ンなんだよ。"
-                            ]
+                                "\\F[p10](Huh...? That look he's giving me...)"
+                            ],
+                            "_original": "\\F[p10]（えっ・・・、なんか視線がっ・・・。）"
                         },
                         {
                             "code": 101,
@@ -2528,15 +2450,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]（っ・・・・・！）"
-                            ]
+                                "\\F[p8]..........."
+                            ],
+                            "_original": "\\F[p8]・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -2546,15 +2470,17 @@
                                 0,
                                 0,
                                 2,
-                                ""
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p9]視線を下に向けると店員のズボンはテントをはっていた。"
-                            ]
+                                "\\F[p8]You like naughty stuff, don't you?"
+                            ],
+                            "_original": "\\F[p8]君、えっち好きなんでしょ？。"
                         },
                         {
                             "code": 101,
@@ -2564,33 +2490,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p8]謝罪とかどうでもいいから抜いてくれない？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p5]ちょ、ちょっとそれは・・・・。"
-                            ]
+                                "\\F[p10]Huh...?"
+                            ],
+                            "_original": "\\F[p10]えっ・・・・？"
                         },
                         {
                             "code": 101,
@@ -2607,8 +2517,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p5]歯切れの悪い返事に店員は声を荒げる。"
-                            ]
+                                "\\F[p10]She couldn't believe her ears at those unexpected words."
+                            ],
+                            "_original": "\\F[p10]予想外の言葉に耳を疑ってしまった。"
                         },
                         {
                             "code": 101,
@@ -2618,15 +2529,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]はぁ！何言ってんの！"
-                            ]
+                                "\\F[p10]You've been flashing me those sexy thighs this whole time,\nand now my cock's rock hard."
+                            ],
+                            "_original": "\\F[p10]さっきからえっちな太もも見せつけられて、僕のチンポがパンパ\nンなんだよ。"
                         },
                         {
                             "code": 101,
@@ -2636,40 +2549,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]一回抜かせてくれれば、親と学校には通報しないでやるって言っ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "てんの！！！何拒否してるわけっ！！！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\F[p10]（ひぃっ。）"
-                            ]
+                                "\\F[p9](...!)"
+                            ],
+                            "_original": "\\F[p9]（っ・・・・・！）"
                         },
                         {
                             "code": 101,
@@ -2686,8 +2576,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]突然の大声に身が縮む。"
-                            ]
+                                "\\F[p9]When she looked down, the clerk's pants were pitching a\ntent."
+                            ],
+                            "_original": "\\F[p9]視線を下に向けると店員のズボンはテントをはっていた。"
                         },
                         {
                             "code": 101,
@@ -2697,22 +2588,37 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]ここで断ったら今後は変態の烙印を押されて、クソみたいな人生"
-                            ]
+                                "\\F[p8]Forget the apology, why don't you get me off instead?"
+                            ],
+                            "_original": "\\F[p8]謝罪とかどうでもいいから抜いてくれない？"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "しか待ってないんだから黙ってはいって言えよ！"
-                            ]
+                                "\\F[p5]W-wait, that's..."
+                            ],
+                            "_original": "\\F[p5]ちょ、ちょっとそれは・・・・。"
                         },
                         {
                             "code": 101,
@@ -2729,8 +2635,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p10]店員は早口でまくし立て反論を許さなかった。"
-                            ]
+                                "\\F[p5]At her halfhearted reply, the clerk raised his voice."
+                            ],
+                            "_original": "\\F[p5]歯切れの悪い返事に店員は声を荒げる。"
                         },
                         {
                             "code": 101,
@@ -2740,15 +2647,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p11]はっ、・・・・・はい。"
-                            ]
+                                "\\F[p10]Huh?! What are you saying!"
+                            ],
+                            "_original": "\\F[p10]はぁ！何言ってんの！"
                         },
                         {
                             "code": 101,
@@ -2758,15 +2667,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p11]そ、その代わりこのことは誰にも・・・。"
-                            ]
+                                "\\F[p10]I'm telling you, let me get off once and I won't report you\nto your parents or your school!!! What are you refusing\nfor?!!!"
+                            ],
+                            "_original": "\\F[p10]一回抜かせてくれれば、親と学校には通報しないでやるって言っ\nてんの！！！何拒否してるわけっ！！！"
                         },
                         {
                             "code": 101,
@@ -2776,15 +2687,135 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p10](Eek.)"
+                            ],
+                            "_original": "\\F[p10]（ひぃっ。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[p11]はいはい、じゃあこれで合意ね。"
+                                "\\F[p10]She shrank back at the sudden shout."
+                            ],
+                            "_original": "\\F[p10]突然の大声に身が縮む。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p10]If you refuse here, you'll be branded a pervert from now on\nand nothing but a shitty life awaits you, so shut up and say\nyes!"
+                            ],
+                            "_original": "\\F[p10]ここで断ったら今後は変態の烙印を押されて、クソみたいな人生\nしか待ってないんだから黙ってはいって言えよ！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p10]The clerk rattled on fast, leaving no room for argument."
+                            ],
+                            "_original": "\\F[p10]店員は早口でまくし立て反論を許さなかった。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p11]Hah... ...yes."
+                            ],
+                            "_original": "\\F[p11]はっ、・・・・・はい。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p11]B-but in exchange, you can't tell anyone about this..."
+                            ],
+                            "_original": "\\F[p11]そ、その代わりこのことは誰にも・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\F[p11]Yeah, yeah, so it's a deal then."
+                            ],
+                            "_original": "\\F[p11]はいはい、じゃあこれで合意ね。"
                         },
                         {
                             "code": 221,
@@ -2806,8 +2837,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員はリリアをテーブルに押し倒した。"
-                            ]
+                                "The clerk pushed Lilia down onto the table."
+                            ],
+                            "_original": "店員はリリアをテーブルに押し倒した。"
                         },
                         {
                             "code": 241,
@@ -2829,15 +2861,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ！えっ・・っ！"
-                            ]
+                                "Huh?! Wh-wha...?!"
+                            ],
+                            "_original": "えっ！えっ・・っ！"
                         },
                         {
                             "code": 101,
@@ -2847,15 +2881,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じゃあ、そのえっちな太ももを使わせてね。"
-                            ]
+                                "All right, let me use those sexy thighs of yours."
+                            ],
+                            "_original": "じゃあ、そのえっちな太ももを使わせてね。"
                         },
                         {
                             "code": 250,
@@ -2884,15 +2920,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員はパンパンに膨れ上がった性器を取り出しリリアの太ももに"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "挟んだ。"
-                            ]
+                                "The clerk pulled out his swollen, rock-hard cock and wedged\nit between Lilia's thighs."
+                            ],
+                            "_original": "店員はパンパンに膨れ上がった性器を取り出しリリアの太ももに\n挟んだ。"
                         },
                         {
                             "code": 231,
@@ -2942,15 +2972,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おぉ・・・、なんて圧だ。素股サイコーだ・・・。"
-                            ]
+                                "Oh... what pressure. Thigh-fucking is the best..."
+                            ],
+                            "_original": "おぉ・・・、なんて圧だ。素股サイコーだ・・・。"
                         },
                         {
                             "code": 101,
@@ -2967,8 +2999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアの太ももの感触を愉しんでニヤニヤしていた。"
-                            ]
+                                "He grinned, savoring the feel of Lilia's thighs."
+                            ],
+                            "_original": "リリアの太ももの感触を愉しんでニヤニヤしていた。"
                         },
                         {
                             "code": 101,
@@ -2978,58 +3011,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（き、気持ち悪い・・・。）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "店員のいやらしい手つきや、初めて見る性器に嫌悪感を拭えなかっ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "た。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "じゃあそろそろ動くね。"
-                            ]
+                                "(Th-this is disgusting...)"
+                            ],
+                            "_original": "（き、気持ち悪い・・・。）"
                         },
                         {
                             "code": 101,
@@ -3046,8 +3038,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぬちゅぬちゅっ。"
+                                "She couldn't shake her revulsion at the clerk's lewd\nmovements and the first penis she'd ever seen."
+                            ],
+                            "_original": "店員のいやらしい手つきや、初めて見る性器に嫌悪感を拭えなかっ\nた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Okay, I'm gonna start moving now."
+                            ],
+                            "_original": "じゃあそろそろ動くね。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Squelch, squelch."
+                            ],
+                            "_original": "ぬちゅぬちゅっ。"
                         },
                         {
                             "code": 245,
@@ -3076,15 +3108,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員の我慢汁とリリアの愛液が混ざりスムーズに出し入れすること"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ができた。"
-                            ]
+                                "The clerk's precum mixed with Lilia's love juices, letting\nhim slide in and out smoothly."
+                            ],
+                            "_original": "店員の我慢汁とリリアの愛液が混ざりスムーズに出し入れすること\nができた。"
                         },
                         {
                             "code": 101,
@@ -3094,15 +3120,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すげっ、これは太ももマンコだ。"
-                            ]
+                                "Damn, this is a real thigh pussy."
+                            ],
+                            "_original": "すげっ、これは太ももマンコだ。"
                         },
                         {
                             "code": 235,
@@ -3135,15 +3163,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（こっ、この人は何を言ってるの・・・っ。）"
-                            ]
+                                "(Wh-what is this guy even saying...?)"
+                            ],
+                            "_original": "（こっ、この人は何を言ってるの・・・っ。）"
                         },
                         {
                             "code": 221,
@@ -3177,8 +3207,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員の挿入は続き、そろそろ射精しそうになっていた。"
-                            ]
+                                "The clerk kept thrusting, and he was getting close to\ncumming."
+                            ],
+                            "_original": "店員の挿入は続き、そろそろ射精しそうになっていた。"
                         },
                         {
                             "code": 101,
@@ -3188,15 +3219,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おぉぉ、もう射精そう・・・。"
-                            ]
+                                "Ohhh, I'm gonna cum already..."
+                            ],
+                            "_original": "おぉぉ、もう射精そう・・・。"
                         },
                         {
                             "code": 101,
@@ -3206,15 +3239,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精子あびろっ、変態女！"
-                            ]
+                                "Take my cum, you perverted bitch!"
+                            ],
+                            "_original": "精子あびろっ、変態女！"
                         },
                         {
                             "code": 235,
@@ -3247,15 +3282,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ・・・・！"
-                            ]
+                                "Huh...?!"
+                            ],
+                            "_original": "えっ・・・・！"
                         },
                         {
                             "code": 246,
@@ -3272,15 +3309,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ちょ、ちょっと待ってください！出すならティッシュにっ・・・。"
-                            ]
+                                "W-wait a second! If you're gonna cum, do it in a tissue..."
+                            ],
+                            "_original": "ちょ、ちょっと待ってください！出すならティッシュにっ・・・。"
                         },
                         {
                             "code": 224,
@@ -3360,8 +3399,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "びゅるっ、びゅるる。"
-                            ]
+                                "Spurt, spurt."
+                            ],
+                            "_original": "びゅるっ、びゅるる。"
                         },
                         {
                             "code": 101,
@@ -3371,15 +3411,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "きゃっ！"
-                            ]
+                                "Kyaah!"
+                            ],
+                            "_original": "きゃっ！"
                         },
                         {
                             "code": 101,
@@ -3396,8 +3438,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアの制止を聞かずに射精する。"
-                            ]
+                                "He ignores Lilia's protests and cums."
+                            ],
+                            "_original": "リリアの制止を聞かずに射精する。"
                         },
                         {
                             "code": 235,
@@ -3430,15 +3473,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（・・・・・・・こ、これが精液？）"
-                            ]
+                                "(...Th-this is semen?)"
+                            ],
+                            "_original": "（・・・・・・・こ、これが精液？）"
                         },
                         {
                             "code": 101,
@@ -3448,33 +3493,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（く、臭いし、汚い・・・。）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "リリアは初めて見る精液に戸惑っていた。"
-                            ]
+                                "(It stinks, and it's filthy...)"
+                            ],
+                            "_original": "（く、臭いし、汚い・・・。）"
                         },
                         {
                             "code": 101,
@@ -3491,33 +3520,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員は満足そうにしていたが、次第にリリアの秘部をじっと見始"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "めた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・・・・・。"
-                            ]
+                                "Lilia was bewildered by the semen she was seeing for the\nfirst time."
+                            ],
+                            "_original": "リリアは初めて見る精液に戸惑っていた。"
                         },
                         {
                             "code": 101,
@@ -3534,8 +3539,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "その時、チーンと呼び鈴が鳴る音が聞こえた。"
+                                "The clerk looked satisfied, but gradually he started to\nstare intently at Lilia's private parts."
+                            ],
+                            "_original": "店員は満足そうにしていたが、次第にリリアの秘部をじっと見始\nめた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "......"
+                            ],
+                            "_original": "・・・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "At that moment, the ding of a service bell rang out."
+                            ],
+                            "_original": "その時、チーンと呼び鈴が鳴る音が聞こえた。"
                         },
                         {
                             "code": 250,
@@ -3557,15 +3602,17 @@
                                 0,
                                 0,
                                 2,
-                                "客"
-                            ]
+                                "Customer"
+                            ],
+                            "_original": "客"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あの～、会計したいんですけど～。"
-                            ]
+                                "Umm, I'd like to check out, please～."
+                            ],
+                            "_original": "あの～、会計したいんですけど～。"
                         },
                         {
                             "code": 101,
@@ -3582,8 +3629,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "レジの方から声が聞こえた。"
-                            ]
+                                "A voice came from the register."
+                            ],
+                            "_original": "レジの方から声が聞こえた。"
                         },
                         {
                             "code": 230,
@@ -3607,8 +3655,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "楽しみを邪魔された店員は真顔になり、次の瞬間怒号を飛ばした。"
-                            ]
+                                "His fun interrupted, the clerk went stone-faced, and the\nnext instant he let out a furious shout."
+                            ],
+                            "_original": "楽しみを邪魔された店員は真顔になり、次の瞬間怒号を飛ばした。"
                         },
                         {
                             "code": 235,
@@ -3641,15 +3690,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うるせえっ！今休憩中だっ！！"
-                            ]
+                                "Shut up! I'm on break right now!!"
+                            ],
+                            "_original": "うるせえっ！今休憩中だっ！！"
                         },
                         {
                             "code": 101,
@@ -3659,33 +3710,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "他のコンビニ行ってろっ！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一瞬無音になった。"
-                            ]
+                                "Go to another convenience store!"
+                            ],
+                            "_original": "他のコンビニ行ってろっ！"
                         },
                         {
                             "code": 101,
@@ -3702,15 +3737,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "客は怯えて帰ったのか、その後レジの方から音が聞こえてくるこ"
+                                "For a moment there was dead silence."
+                            ],
+                            "_original": "一瞬無音になった。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "とはなかった。"
-                            ]
+                                "The customer must have left in fear, because no sound came\nfrom the register after that."
+                            ],
+                            "_original": "客は怯えて帰ったのか、その後レジの方から音が聞こえてくるこ\nとはなかった。"
                         },
                         {
                             "code": 230,
@@ -3727,15 +3775,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "まっ、まずい・・・。つ、つい・・・っ。"
-                            ]
+                                "Th-this is bad... I-I just lost it..."
+                            ],
+                            "_original": "まっ、まずい・・・。つ、つい・・・っ。"
                         },
                         {
                             "code": 101,
@@ -3745,33 +3795,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、このことが本部にバレたらクビ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "店員は癇癪持ちなのか、ぶつぶつと独り言をしゃべっている。"
-                            ]
+                                "I-if head office finds out about this, I'm fired..."
+                            ],
+                            "_original": "こ、このことが本部にバレたらクビ・・・。"
                         },
                         {
                             "code": 101,
@@ -3788,33 +3822,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やがて、リリアを見つめてきた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "（素股で終わるつもりだったけど、どうせなら行くところまで行っ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "てやる。）"
-                            ]
+                                "Maybe he had a short temper, because the clerk kept\nmuttering to himself."
+                            ],
+                            "_original": "店員は癇癪持ちなのか、ぶつぶつと独り言をしゃべっている。"
                         },
                         {
                             "code": 101,
@@ -3831,8 +3841,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "無敵の人になった店員はリリアの秘部に性器を当てた。"
-                            ]
+                                "Before long, he turned his gaze to Lilia."
+                            ],
+                            "_original": "やがて、リリアを見つめてきた。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(I was planning to finish with just thigh-fucking, but if\nI'm going down anyway, I'll go all the way.)"
+                            ],
+                            "_original": "（素股で終わるつもりだったけど、どうせなら行くところまで行っ\nてやる。）"
                         },
                         {
                             "code": 101,
@@ -3849,33 +3880,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "先ほどの大声で縮こまっていたリリアだが店員が何をしようとして"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いるのか理解し、逃げようとしたがもう遅かった。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "へっ・・・、まっ、待って・・・！"
-                            ]
+                                "With nothing left to lose, the clerk pressed his cock\nagainst Lilia's private parts."
+                            ],
+                            "_original": "無敵の人になった店員はリリアの秘部に性器を当てた。"
                         },
                         {
                             "code": 101,
@@ -3892,15 +3899,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "成す術なく、ただただ自分の処女が失われるのを見ていることしか"
+                                "Lilia had shrunk back from that earlier shouting, but when\nshe realized what the clerk was trying to do and tried to\nflee, it was already too late."
+                            ],
+                            "_original": "先ほどの大声で縮こまっていたリリアだが店員が何をしようとして\nいるのか理解し、逃げようとしたがもう遅かった。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Huh...? W-wait...!"
+                            ],
+                            "_original": "へっ・・・、まっ、待って・・・！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "できなかった。"
-                            ]
+                                "Helpless, all she could do was watch her own virginity be\ntaken from her."
+                            ],
+                            "_original": "成す術なく、ただただ自分の処女が失われるのを見ていることしか\nできなかった。"
                         },
                         {
                             "code": 235,
@@ -3952,8 +3992,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "みちっ、みちみちっ、ずぷっ。"
-                            ]
+                                "Stretching, straining, shhlp."
+                            ],
+                            "_original": "みちっ、みちみちっ、ずぷっ。"
                         },
                         {
                             "code": 101,
@@ -3963,15 +4004,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "い゛っ、い゛っっっぅぅぅ・・・！！！"
-                            ]
+                                "Agh, aghhhhh...!!!"
+                            ],
+                            "_original": "い゛っ、い゛っっっぅぅぅ・・・！！！"
                         },
                         {
                             "code": 101,
@@ -3988,8 +4031,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアの処女膜を突き破りピストンを開始した。"
-                            ]
+                                "He broke through Lilia's hymen and began thrusting."
+                            ],
+                            "_original": "リリアの処女膜を突き破りピストンを開始した。"
                         },
                         {
                             "code": 245,
@@ -4034,15 +4078,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん゛っ、んんっ・・・、ぬっ、抜いてくださいっ・・・。"
-                            ]
+                                "Nngh, nnh..., p-pull it out, please..."
+                            ],
+                            "_original": "ん゛っ、んんっ・・・、ぬっ、抜いてくださいっ・・・。"
                         },
                         {
                             "code": 101,
@@ -4059,8 +4105,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員はリリアの泣き顔に興奮し、やめる気配はなかった。"
-                            ]
+                                "The clerk was aroused by Lilia's crying face, with no sign\nof stopping."
+                            ],
+                            "_original": "店員はリリアの泣き顔に興奮し、やめる気配はなかった。"
                         },
                         {
                             "code": 101,
@@ -4077,8 +4124,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ずちゅっ！ずちゅっ！"
-                            ]
+                                "Squelch! Squelch!"
+                            ],
+                            "_original": "ずちゅっ！ずちゅっ！"
                         },
                         {
                             "code": 101,
@@ -4088,141 +4136,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すげぇ、極上マンコだっ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "遠慮のないピストンにリリアの身体が悲鳴を上げる。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あ゛っっ、は、激しっ、や、やめっ・・・・！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "うるせえ、やめるわけないだろっ！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お前のせいで職を失うかもしれないんだからな！"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "店員"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "これくらいは埋め合わせしてもらうぞっ。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ひっ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "（うぅ・・・、こ、これは私のせいなの？）"
-                            ]
+                                "Damn, this is a top-grade pussy."
+                            ],
+                            "_original": "すげぇ、極上マンコだっ。"
                         },
                         {
                             "code": 101,
@@ -4239,8 +4163,148 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "全部を否定できないリリアはただ早く終わるようにと願っていた。"
+                                "Lilia's body screamed under his merciless thrusting."
+                            ],
+                            "_original": "遠慮のないピストンにリリアの身体が悲鳴を上げる。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Agghh, i-it's too rough, s-stop...!"
+                            ],
+                            "_original": "あ゛っっ、は、激しっ、や、やめっ・・・・！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Shut up, like hell I'm stopping!"
+                            ],
+                            "_original": "うるせえ、やめるわけないだろっ！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Thanks to you I might lose my job!"
+                            ],
+                            "_original": "お前のせいで職を失うかもしれないんだからな！"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "You're gonna make up for at least this much."
+                            ],
+                            "_original": "これくらいは埋め合わせしてもらうぞっ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Eek..."
+                            ],
+                            "_original": "ひっ・・・。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Ugh... i-is this my fault?)"
+                            ],
+                            "_original": "（うぅ・・・、こ、これは私のせいなの？）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "Unable to deny all of it, Lilia just prayed for it to end\nquickly."
+                            ],
+                            "_original": "全部を否定できないリリアはただ早く終わるようにと願っていた。"
                         },
                         {
                             "code": 221,
@@ -4279,15 +4343,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精子あがってきた！"
-                            ]
+                                "It's coming up, I'm gonna cum!"
+                            ],
+                            "_original": "精子あがってきた！"
                         },
                         {
                             "code": 101,
@@ -4304,8 +4370,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ピストンの速度をあげ、何度も奥を突いた。"
-                            ]
+                                "He sped up his thrusts, slamming into her deepest parts over\nand over."
+                            ],
+                            "_original": "ピストンの速度をあげ、何度も奥を突いた。"
                         },
                         {
                             "code": 245,
@@ -4327,15 +4394,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ”ああ”あぁぁ、い、い゛たいぃ、もっとゆっくりっ・・・！"
-                            ]
+                                "A-aaahh, i-it hurts, go slower...!"
+                            ],
+                            "_original": "あ”ああ”あぁぁ、い、い゛たいぃ、もっとゆっくりっ・・・！"
                         },
                         {
                             "code": 101,
@@ -4345,15 +4414,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おおっ、射精すぞっ、孕んで人生終われっ！"
-                            ]
+                                "Oho, I'm gonna cum, get knocked up and ruin your life!"
+                            ],
+                            "_original": "おおっ、射精すぞっ、孕んで人生終われっ！"
                         },
                         {
                             "code": 235,
@@ -4393,8 +4464,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "突然の中出し宣言に全身の血の気が引いた。"
-                            ]
+                                "At the sudden declaration he'd cum inside, the blood drained\nfrom her whole body."
+                            ],
+                            "_original": "突然の中出し宣言に全身の血の気が引いた。"
                         },
                         {
                             "code": 101,
@@ -4404,15 +4476,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（へっ・・・・。）"
-                            ]
+                                "(Huh...?)"
+                            ],
+                            "_original": "（へっ・・・・。）"
                         },
                         {
                             "code": 235,
@@ -4445,15 +4519,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やっ、やだっ・・・！なっ、中には出さないでぇ！"
-                            ]
+                                "N-no, stop...! D-don't cum inside me!"
+                            ],
+                            "_original": "やっ、やだっ・・・！なっ、中には出さないでぇ！"
                         },
                         {
                             "code": 101,
@@ -4470,8 +4546,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "身じろいで逃げようとするが。"
-                            ]
+                                "She squirmed, trying to get away, but."
+                            ],
+                            "_original": "身じろいで逃げようとするが。"
                         },
                         {
                             "code": 101,
@@ -4488,8 +4565,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "がっしりと脚を掴まれてて、逃げることができなかった。"
-                            ]
+                                "Her legs were gripped firmly, and she couldn't escape."
+                            ],
+                            "_original": "がっしりと脚を掴まれてて、逃げることができなかった。"
                         },
                         {
                             "code": 101,
@@ -4499,15 +4577,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "黙れっ！お前は今日ここで孕むんだよぉ！"
-                            ]
+                                "Shut up! You're getting knocked up right here today!"
+                            ],
+                            "_original": "黙れっ！お前は今日ここで孕むんだよぉ！"
                         },
                         {
                             "code": 235,
@@ -4540,15 +4620,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（こ、この人聞く耳もってないっ！）"
-                            ]
+                                "(Th-this guy won't listen to a word I say!)"
+                            ],
+                            "_original": "（こ、この人聞く耳もってないっ！）"
                         },
                         {
                             "code": 101,
@@ -4558,15 +4640,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（このままじゃホントに・・・・っ。）"
-                            ]
+                                "(At this rate, I'm really gonna...!)"
+                            ],
+                            "_original": "（このままじゃホントに・・・・っ。）"
                         },
                         {
                             "code": 101,
@@ -4576,15 +4660,17 @@
                                 0,
                                 0,
                                 2,
-                                "店員"
-                            ]
+                                "Store Clerk"
+                            ],
+                            "_original": "店員"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "イクぞぉ、種付け中年精子でママになれッッ！"
-                            ]
+                                "Here it comes! Take a dirty old man's cum and become a\nmommy!!"
+                            ],
+                            "_original": "イクぞぉ、種付け中年精子でママになれッッ！"
                         },
                         {
                             "code": 235,
@@ -4617,15 +4703,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だめぇぇぇ！！！"
-                            ]
+                                "Nooooo!!!"
+                            ],
+                            "_original": "だめぇぇぇ！！！"
                         },
                         {
                             "code": 246,
@@ -4712,8 +4800,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぶびゅるるるるっ！"
-                            ]
+                                "Spuuurrrt!"
+                            ],
+                            "_original": "ぶびゅるるるるっ！"
                         },
                         {
                             "code": 101,
@@ -4730,8 +4819,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "精液がリリアの子宮には収まらず溢れ出ていた。"
-                            ]
+                                "The cum couldn't fit inside Lilia's womb and overflowed out."
+                            ],
+                            "_original": "精液がリリアの子宮には収まらず溢れ出ていた。"
                         },
                         {
                             "code": 101,
@@ -4741,15 +4831,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ん゛ぐぅ・・・・、はーっ・・・、はーっ・・・。"
-                            ]
+                                "Nngh... haah... haah..."
+                            ],
+                            "_original": "ん゛ぐぅ・・・・、はーっ・・・、はーっ・・・。"
                         },
                         {
                             "code": 101,
@@ -4759,15 +4851,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "（いやぁっ・・・、こんなのうそ・・・。）"
-                            ]
+                                "(No... this can't be happening...)"
+                            ],
+                            "_original": "（いやぁっ・・・、こんなのうそ・・・。）"
                         },
                         {
                             "code": 221,
@@ -4796,8 +4890,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "店員が満足するまで一方的な性行為は延々と続いた。"
-                            ]
+                                "The one-sided sex went on and on until the clerk was\nsatisfied."
+                            ],
+                            "_original": "店員が満足するまで一方的な性行為は延々と続いた。"
                         },
                         {
                             "code": 242,
@@ -4828,21 +4923,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "直前のイベントに戻りますか？"
-                            ]
+                                "Return to right before this event?"
+                            ],
+                            "_original": "直前のイベントに戻りますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ（Game Over)"
+                                    "Yes",
+                                    "No (Game Over)"
                                 ],
                                 -1,
                                 -1,
                                 1,
                                 1
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ（Game Over)"
                             ]
                         },
                         {

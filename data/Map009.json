@@ -1663,15 +1663,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ありがと～、さっき通話きったけどなにかあった～？"
-                            ]
+                                "Thanks～ I hung up the call just now, but did something\nhappen～?"
+                            ],
+                            "_original": "ありがと～、さっき通話きったけどなにかあった～？"
                         },
                         {
                             "code": 101,
@@ -1681,15 +1683,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]ちょ、ちょっとスカートがめくれて焦っちゃった・・・。"
-                            ]
+                                "\\F[5]W-well, my skirt flipped up and I kind of panicked..."
+                            ],
+                            "_original": "\\F[5]ちょ、ちょっとスカートがめくれて焦っちゃった・・・。"
                         },
                         {
                             "code": 101,
@@ -1699,15 +1703,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[5]あはは、ホントに？まさかめくれるなんてっ。"
-                            ]
+                                "\\F[5]Ahaha, for real? No way it actually flipped up."
+                            ],
+                            "_original": "\\F[5]あはは、ホントに？まさかめくれるなんてっ。"
                         },
                         {
                             "code": 101,
@@ -1717,15 +1723,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]わ、笑い事じゃないよ・・・。"
-                            ]
+                                "\\F[9]I-it's not funny..."
+                            ],
+                            "_original": "\\F[9]わ、笑い事じゃないよ・・・。"
                         },
                         {
                             "code": 101,
@@ -1735,22 +1743,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[9]ごめんね。今回は勝てそうだったから、いつもより罰ゲームの内"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "容過激にしちゃった。"
-                            ]
+                                "\\F[9]Sorry, sorry. It looked like I'd win this time, so I made\nthe punishment game a little more extreme than usual."
+                            ],
+                            "_original": "\\F[9]ごめんね。今回は勝てそうだったから、いつもより罰ゲームの内\n容過激にしちゃった。"
                         },
                         {
                             "code": 101,
@@ -1760,15 +1763,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[4]ま、まあ誰にも見られてないからいいよ・・・。"
-                            ]
+                                "\\F[4]W-well, nobody saw, so it's fine..."
+                            ],
+                            "_original": "\\F[4]ま、まあ誰にも見られてないからいいよ・・・。"
                         },
                         {
                             "code": 101,
@@ -1778,22 +1783,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[4]な～んだ。誰にも見られてないのにもじもじして～、ノーパン好"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "きなの？"
-                            ]
+                                "\\F[4]Huh～? Nobody saw and you're still squirming～ Do you actually\nlike going commando?"
+                            ],
+                            "_original": "\\F[4]な～んだ。誰にも見られてないのにもじもじして～、ノーパン好\nきなの？"
                         },
                         {
                             "code": 101,
@@ -1803,15 +1803,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]うぅ・・・。"
-                            ]
+                                "\\F[14]Ugh..."
+                            ],
+                            "_original": "\\F[14]うぅ・・・。"
                         },
                         {
                             "code": 101,
@@ -1828,8 +1830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[14]さっきのことを思い出して羞恥心がよみがえってきた。"
-                            ]
+                                "\\F[14]Remembering what just happened, her sense of shame came\nflooding back."
+                            ],
+                            "_original": "\\F[14]さっきのことを思い出して羞恥心がよみがえってきた。"
                         },
                         {
                             "code": 101,
@@ -1839,15 +1842,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[3]つ、次は負けないから。"
-                            ]
+                                "\\F[3]N-next time I won't lose."
+                            ],
+                            "_original": "\\F[3]つ、次は負けないから。"
                         },
                         {
                             "code": 101,
@@ -1857,15 +1862,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかり"
-                            ]
+                                "Akari"
+                            ],
+                            "_original": "あかり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[3]はいはい。アイスありがとね～。"
-                            ]
+                                "\\F[3]Yeah, yeah. Thanks for the ice cream～"
+                            ],
+                            "_original": "\\F[3]はいはい。アイスありがとね～。"
                         },
                         {
                             "code": 221,
@@ -1904,15 +1911,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]ふぅ・・・。これで罰ゲームは終わり。アパートに帰ろう。"
-                            ]
+                                "\\F[2]Phew... And with that, the punishment game is over. Let's\nhead back to the apartment."
+                            ],
+                            "_original": "\\F[2]ふぅ・・・。これで罰ゲームは終わり。アパートに帰ろう。"
                         },
                         {
                             "code": 121,

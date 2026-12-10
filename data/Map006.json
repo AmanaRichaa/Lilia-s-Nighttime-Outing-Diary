@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "廊下",
+    "displayName": "Hallway",
     "encounterList": [],
     "encounterStep": 30,
     "height": 9,
@@ -2005,15 +2005,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]こっちはB組の教室だね。"
-                            ]
+                                "\\F[2]This is Class B's room, huh."
+                            ],
+                            "_original": "\\F[2]こっちはB組の教室だね。"
                         },
                         {
                             "code": 0,

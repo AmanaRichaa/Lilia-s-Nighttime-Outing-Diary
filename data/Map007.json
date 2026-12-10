@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "正門",
+    "displayName": "Main Gate",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -2720,8 +2720,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]こっちは違う学年の方だね。"
-                            ]
+                                "\\F[2]This one's a different year, then."
+                            ],
+                            "_original": "\\F[2]こっちは違う学年の方だね。"
                         },
                         {
                             "code": 205,
@@ -2829,8 +2830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]こっちは違う学年の方だね。"
-                            ]
+                                "\\F[2]This one's a different year, then."
+                            ],
+                            "_original": "\\F[2]こっちは違う学年の方だね。"
                         },
                         {
                             "code": 205,
@@ -3441,15 +3443,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]うーん。ちょっとのど乾いたし自販機で何か買っていこうかな。"
-                            ]
+                                "\\F[2]Hmm. I'm kinda thirsty, maybe I'll grab something from the\nvending machine."
+                            ],
+                            "_original": "\\F[2]うーん。ちょっとのど乾いたし自販機で何か買っていこうかな。"
                         },
                         {
                             "code": 205,
@@ -3504,15 +3508,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]あれ、あったかい飲み物が増えてる。"
-                            ]
+                                "\\F[8]Huh, there are more hot drinks now."
+                            ],
+                            "_original": "\\F[8]あれ、あったかい飲み物が増えてる。"
                         },
                         {
                             "code": 101,
@@ -3522,15 +3528,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[8]もう１０月だから切り替わる時期なのかな。"
-                            ]
+                                "\\F[8]It's already October, so I guess it's about time they switch\nover."
+                            ],
+                            "_original": "\\F[8]もう１０月だから切り替わる時期なのかな。"
                         },
                         {
                             "code": 213,
@@ -3549,15 +3557,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[7]あっ！ミルクココアだ、これにしよう！"
-                            ]
+                                "\\F[7]Ah! Milk cocoa, I'll get this one!"
+                            ],
+                            "_original": "\\F[7]あっ！ミルクココアだ、これにしよう！"
                         },
                         {
                             "code": 250,
@@ -3593,8 +3603,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[7]ゴクッゴクッ"
-                            ]
+                                "\\F[7]Gulp, gulp"
+                            ],
+                            "_original": "\\F[7]ゴクッゴクッ"
                         },
                         {
                             "code": 101,
@@ -3604,15 +3615,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[7]んっ、んっ。はぁーっ。おいしい。"
-                            ]
+                                "\\F[7]Mm, mm. Haah. So good."
+                            ],
+                            "_original": "\\F[7]んっ、んっ。はぁーっ。おいしい。"
                         },
                         {
                             "code": 221,
@@ -3639,15 +3652,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[2]一気に飲んじゃった、水分補給もできたし帰ろう。"
-                            ]
+                                "\\F[2]I drank it all in one go. Got my hydration in too, so let's\nhead home."
+                            ],
+                            "_original": "\\F[2]一気に飲んじゃった、水分補給もできたし帰ろう。"
                         },
                         {
                             "code": 121,

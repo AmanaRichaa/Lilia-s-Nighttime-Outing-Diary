@@ -16,7 +16,7 @@
         "volume": 90
     },
     "disableDashing": false,
-    "displayName": "公園トイレ",
+    "displayName": "Park Restroom",
     "encounterList": [],
     "encounterStep": 30,
     "height": 20,
@@ -3092,15 +3092,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h14]はぁっ！はぁっ！はぁっ！"
-                            ]
+                                "\\F[h14]Hah! Hah! Hah!"
+                            ],
+                            "_original": "\\F[h14]はぁっ！はぁっ！はぁっ！"
                         },
                         {
                             "code": 101,
@@ -3110,15 +3112,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h14]あ、危なかったっ！"
-                            ]
+                                "\\F[h14]Th-that was close!"
+                            ],
+                            "_original": "\\F[h14]あ、危なかったっ！"
                         },
                         {
                             "code": 101,
@@ -3128,15 +3132,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h9]で、でもすごく楽しかった！"
-                            ]
+                                "\\F[h9]B-but it was so much fun!"
+                            ],
+                            "_original": "\\F[h9]で、でもすごく楽しかった！"
                         },
                         {
                             "code": 221,
@@ -3158,8 +3164,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "満足したリリアは紙袋に入れていた服を着ることにした。"
-                            ]
+                                "Satisfied, Lilia decided to put on the clothes she'd kept in\nthe paper bag."
+                            ],
+                            "_original": "満足したリリアは紙袋に入れていた服を着ることにした。"
                         },
                         {
                             "code": 101,
@@ -3176,8 +3183,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "が、途中でおしっこがしたくなった。"
-                            ]
+                                "But partway through, she suddenly needed to pee."
+                            ],
+                            "_original": "が、途中でおしっこがしたくなった。"
                         },
                         {
                             "code": 101,
@@ -3187,22 +3195,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h8]はぁっ・・・、はぁっ・・・、あ、安心したからかな？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おしっこしたい・・・。"
-                            ]
+                                "\\F[h8]Hah... hah... m-maybe it's because I relaxed? I need to\npee..."
+                            ],
+                            "_original": "\\F[h8]はぁっ・・・、はぁっ・・・、あ、安心したからかな？\nおしっこしたい・・・。"
                         },
                         {
                             "code": 101,
@@ -3212,15 +3215,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h3]・・・・・。"
-                            ]
+                                "\\F[h3]..."
+                            ],
+                            "_original": "\\F[h3]・・・・・。"
                         },
                         {
                             "code": 101,
@@ -3230,22 +3235,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]どうせ男子トイレに来たんだから男の子がする方でやってみよう"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・・・かな。"
-                            ]
+                                "\\F[h10]Since I came all the way to the men's room anyway, maybe\nI'll try doing it the way boys do... I guess."
+                            ],
+                            "_original": "\\F[h10]どうせ男子トイレに来たんだから男の子がする方でやってみよう\n・・・かな。"
                         },
                         {
                             "code": 101,
@@ -3255,15 +3255,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h10]なんて・・・・。"
-                            ]
+                                "\\F[h10]Just kidding..."
+                            ],
+                            "_original": "\\F[h10]なんて・・・・。"
                         },
                         {
                             "code": 101,
@@ -3273,15 +3275,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h3]・・・・。"
-                            ]
+                                "\\F[h3]..."
+                            ],
+                            "_original": "\\F[h3]・・・・。"
                         },
                         {
                             "code": 101,
@@ -3298,15 +3302,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[h3]リリアはスカートだけ身に着けた状態で個室を出て小便器に向か"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "った。"
-                            ]
+                                "\\F[h3]With only her skirt on, Lilia left the stall and headed for\nthe urinal."
+                            ],
+                            "_original": "\\F[h3]リリアはスカートだけ身に着けた状態で個室を出て小便器に向か\nった。"
                         },
                         {
                             "code": 211,
@@ -3375,15 +3373,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ♡はぁ♡はぁ♡"
-                            ]
+                                "Hah♡ Hah♡ Hah♡"
+                            ],
+                            "_original": "はぁ♡はぁ♡はぁ♡"
                         },
                         {
                             "code": 101,
@@ -3400,8 +3400,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "リリアはスカートをめくり、もう片方の手で秘部を広げた。"
-                            ]
+                                "Lilia lifted her skirt and spread her privates open with her\nother hand."
+                            ],
+                            "_original": "リリアはスカートをめくり、もう片方の手で秘部を広げた。"
                         },
                         {
                             "code": 101,
@@ -3411,15 +3412,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、ここでするなんて・・・。だ、誰かくるかも・・・♡"
-                            ]
+                                "D-doing it right here... S-someone might come...♡"
+                            ],
+                            "_original": "こ、ここでするなんて・・・。だ、誰かくるかも・・・♡"
                         },
                         {
                             "code": 101,
@@ -3436,8 +3439,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "スリルのある状況に自然と口元が緩む。"
-                            ]
+                                "A smile crept onto her lips at the thrilling situation."
+                            ],
+                            "_original": "スリルのある状況に自然と口元が緩む。"
                         },
                         {
                             "code": 101,
@@ -3447,15 +3451,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んっ、で、出ちゃうっ・・・。"
-                            ]
+                                "Ngh, i-it's coming out..."
+                            ],
+                            "_original": "んっ、で、出ちゃうっ・・・。"
                         },
                         {
                             "code": 250,
@@ -3507,8 +3513,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "じょぼぼ、じょぼぼぼぼ"
-                            ]
+                                "Splashhh, splish-splashhh"
+                            ],
+                            "_original": "じょぼぼ、じょぼぼぼぼ"
                         },
                         {
                             "code": 101,
@@ -3525,8 +3532,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "遠慮のない下品な音がトイレに響く。"
-                            ]
+                                "A shameless, crude sound echoed through the restroom."
+                            ],
+                            "_original": "遠慮のない下品な音がトイレに響く。"
                         },
                         {
                             "code": 101,
@@ -3536,15 +3544,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁっー♡はぁっー♡。"
-                            ]
+                                "Haahh♡ Haahh♡"
+                            ],
+                            "_original": "はぁっー♡はぁっー♡。"
                         },
                         {
                             "code": 101,
@@ -3554,15 +3564,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、おしっこしてるだけなのにきもちいい・・・。"
-                            ]
+                                "I-I'm just peeing, but it feels so good..."
+                            ],
+                            "_original": "お、おしっこしてるだけなのにきもちいい・・・。"
                         },
                         {
                             "code": 101,
@@ -3579,8 +3591,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "その時こちらに向かってくる足音が聞こえた。"
-                            ]
+                                "Just then, she heard footsteps coming her way."
+                            ],
+                            "_original": "その時こちらに向かってくる足音が聞こえた。"
                         },
                         {
                             "code": 235,
@@ -3620,15 +3633,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "先ほどまで笑顔だったリリアは期待と、緊張が入り混じった複雑な"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "表情になった。"
-                            ]
+                                "Lilia, who had been smiling moments ago, now wore a\ncomplicated expression, a mix of anticipation and tension."
+                            ],
+                            "_original": "先ほどまで笑顔だったリリアは期待と、緊張が入り混じった複雑な\n表情になった。"
                         },
                         {
                             "code": 101,
@@ -3638,28 +3645,34 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いっ、今すぐ個室に戻らないと・・・っ、で、でもっ・・・。"
-                            ]
+                                "I-I have to get back to the stall right now... b-but..."
+                            ],
+                            "_original": "いっ、今すぐ個室に戻らないと・・・っ、で、でもっ・・・。"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "このままする",
-                                    "急いで個室に戻る"
+                                    "Keep going like this",
+                                    "Hurry back to the stall"
                                 ],
                                 -1,
                                 -1,
                                 1,
                                 1
+                            ],
+                            "_original": [
+                                "このままする",
+                                "急いで個室に戻る"
                             ]
                         },
                         {
@@ -3701,15 +3714,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "・・・・・・・・・・・・。"
-                            ]
+                                "..."
+                            ],
+                            "_original": "・・・・・・・・・・・・。"
                         },
                         {
                             "code": 101,
@@ -3726,8 +3741,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "最後の一滴が出てもリリアはその場に立ち尽くしていた・・・。"
-                            ]
+                                "Even after the last drop came out, Lilia just stood there\nfrozen in place..."
+                            ],
+                            "_original": "最後の一滴が出てもリリアはその場に立ち尽くしていた・・・。"
                         },
                         {
                             "code": 101,
@@ -3737,105 +3753,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（あっ、あははっ・・・・。わ、私何してるんだろう・・・。）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "入ってきた男はリリアの姿に驚いていた。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お、女っ？入る方間違えたかっ！？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "（いや、女子トイレに小便器があるはずない・・・！）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "（なんなんだこの女。露出狂！？）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "リリア"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "（あっ・・・・、ああぁっ・・・。見られてる・・・。）"
-                            ]
+                                "(Ah, ahaha... Wh-what am I even doing...)"
+                            ],
+                            "_original": "（あっ、あははっ・・・・。わ、私何してるんだろう・・・。）"
                         },
                         {
                             "code": 101,
@@ -3852,8 +3780,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男はリリアの裸を見て性器がだんだん固くなっていた。"
-                            ]
+                                "The man who walked in was startled by the sight of Lilia."
+                            ],
+                            "_original": "入ってきた男はリリアの姿に驚いていた。"
                         },
                         {
                             "code": 101,
@@ -3863,15 +3792,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（く、くそっ、ヤリてぇ・・・。）"
-                            ]
+                                "A-a girl?! Did I walk into the wrong one?!"
+                            ],
+                            "_original": "お、女っ？入る方間違えたかっ！？"
                         },
                         {
                             "code": 101,
@@ -3881,22 +3812,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（こ、こんなとこで脱いでおしっこしてる女なんだ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "押せばいけるはず・・・。）"
-                            ]
+                                "(No, there's no way there'd be a urinal in the women's\nroom...!)"
+                            ],
+                            "_original": "（いや、女子トイレに小便器があるはずない・・・！）"
                         },
                         {
                             "code": 101,
@@ -3906,22 +3832,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "お、おい。こんなとこで露出かよ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "俺が相手になってやるぜ。"
-                            ]
+                                "(What's with this girl. An exhibitionist?!)"
+                            ],
+                            "_original": "（なんなんだこの女。露出狂！？）"
                         },
                         {
                             "code": 101,
@@ -3931,15 +3852,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（あっ、あぁ・・・。私ついに犯されちゃうんだ・・・。）"
-                            ]
+                                "(Ah... aah... He's watching me...)"
+                            ],
+                            "_original": "（あっ・・・・、ああぁっ・・・。見られてる・・・。）"
                         },
                         {
                             "code": 101,
@@ -3949,15 +3872,16 @@
                                 0,
                                 0,
                                 2,
-                                "男"
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "そ、その便器に手を付けてケツをこっちに向けな。"
-                            ]
+                                "The man's cock was gradually getting hard at the sight of\nLilia's naked body."
+                            ],
+                            "_original": "男はリリアの裸を見て性器がだんだん固くなっていた。"
                         },
                         {
                             "code": 101,
@@ -3967,15 +3891,117 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "はっ、はい・・・。"
-                            ]
+                                "(D-damn it, I wanna fuck her...)"
+                            ],
+                            "_original": "（く、くそっ、ヤリてぇ・・・。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Man"
+                            ],
+                            "_original": "男"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "(Sh-she's a girl who strips down and pees in a place like\nthis... If I push, I bet I can get her...)"
+                            ],
+                            "_original": "（こ、こんなとこで脱いでおしっこしてる女なんだ・・・。\n押せばいけるはず・・・。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Man"
+                            ],
+                            "_original": "男"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "H-hey. Flashing yourself in a place like this. I'll take you\non, then."
+                            ],
+                            "_original": "お、おい。こんなとこで露出かよ。\n俺が相手になってやるぜ。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "(Ah, aah... I'm finally gonna get raped...)"
+                            ],
+                            "_original": "（あっ、あぁ・・・。私ついに犯されちゃうんだ・・・。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Man"
+                            ],
+                            "_original": "男"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "P-put your hands on that urinal and stick your ass out\ntoward me."
+                            ],
+                            "_original": "そ、その便器に手を付けてケツをこっちに向けな。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "Y-yes..."
+                            ],
+                            "_original": "はっ、はい・・・。"
                         },
                         {
                             "code": 221,
@@ -3997,8 +4023,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "リリアは男の言われたとおりにし、お尻を突き出した。"
-                            ]
+                                "Lilia did as the man said and thrust out her ass."
+                            ],
+                            "_original": "リリアは男の言われたとおりにし、お尻を突き出した。"
                         },
                         {
                             "code": 235,
@@ -4043,15 +4070,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（な、なんだこの女無言で見つめてきて・・・）"
-                            ]
+                                "(Wh-what's with this girl, staring at me without a word...)"
+                            ],
+                            "_original": "（な、なんだこの女無言で見つめてきて・・・）"
                         },
                         {
                             "code": 101,
@@ -4061,15 +4090,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（だ、大丈夫だよな、そういうことでいいんだよな・・・？）"
-                            ]
+                                "(I-it's fine, right? This means she's up for it, right...?)"
+                            ],
+                            "_original": "（だ、大丈夫だよな、そういうことでいいんだよな・・・？）"
                         },
                         {
                             "code": 101,
@@ -4079,15 +4110,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（よ、よし。）"
-                            ]
+                                "(A-all right.)"
+                            ],
+                            "_original": "（よ、よし。）"
                         },
                         {
                             "code": 101,
@@ -4104,8 +4137,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男は意を決して勃起した性器を挿入した。"
-                            ]
+                                "The man steeled himself and thrust his erect cock inside."
+                            ],
+                            "_original": "男は意を決して勃起した性器を挿入した。"
                         },
                         {
                             "code": 235,
@@ -4157,8 +4191,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "みちっ、ぐぷぷぷっ・・・。"
-                            ]
+                                "Snug, squelch-squelch..."
+                            ],
+                            "_original": "みちっ、ぐぷぷぷっ・・・。"
                         },
                         {
                             "code": 101,
@@ -4168,15 +4203,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ん゛っ、んんっ～～～！"
-                            ]
+                                "Nngh, nnnh～～～!"
+                            ],
+                            "_original": "ん゛っ、んんっ～～～！"
                         },
                         {
                             "code": 101,
@@ -4186,15 +4223,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "はっ？こいつ処女・・・？いやそんなことより・・・。"
-                            ]
+                                "Huh? Is this chick a virgin...? No, more importantly..."
+                            ],
+                            "_original": "はっ？こいつ処女・・・？いやそんなことより・・・。"
                         },
                         {
                             "code": 101,
@@ -4204,51 +4243,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "デカケツなだけあって締りがやべぇ・・・。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ぎゅっぎゅっっと男の性器に吸い付く。"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "男"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "（挿れてるだけでい、イキそうだ・・・。）"
-                            ]
+                                "With an ass that big, she's crazy tight..."
+                            ],
+                            "_original": "デカケツなだけあって締りがやべぇ・・・。"
                         },
                         {
                             "code": 101,
@@ -4265,8 +4270,48 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男はしばらく挿入したままの姿勢でいた。"
+                                "Her pussy clenches and sucks greedily at the man's cock."
+                            ],
+                            "_original": "ぎゅっぎゅっっと男の性器に吸い付く。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Man"
+                            ],
+                            "_original": "男"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "(I-I'm gonna cum just from being inside her...)"
+                            ],
+                            "_original": "（挿れてるだけでい、イキそうだ・・・。）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "The man stayed buried inside her for a while."
+                            ],
+                            "_original": "男はしばらく挿入したままの姿勢でいた。"
                         },
                         {
                             "code": 235,
@@ -4299,15 +4344,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "はぁーっ・・・・、はぁーっ・・・。"
-                            ]
+                                "Haah... haah..."
+                            ],
+                            "_original": "はぁーっ・・・・、はぁーっ・・・。"
                         },
                         {
                             "code": 101,
@@ -4324,15 +4371,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "処女膜を破られたことで痛がっていたが、他の感覚もあることに気"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "付く。"
-                            ]
+                                "The pain of her hymen being torn hurt, but she noticed there\nwere other sensations too."
+                            ],
+                            "_original": "処女膜を破られたことで痛がっていたが、他の感覚もあることに気\n付く。"
                         },
                         {
                             "code": 101,
@@ -4342,15 +4383,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（いっ、痛いけど、き、気持ちいいのも一緒に感じるっ。）"
-                            ]
+                                "(I-it hurts, but... I'm feeling good at the same time.)"
+                            ],
+                            "_original": "（いっ、痛いけど、き、気持ちいいのも一緒に感じるっ。）"
                         },
                         {
                             "code": 101,
@@ -4367,8 +4410,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "少ししてリリアは消え入りそうな声で男を誘う。"
-                            ]
+                                "After a moment, Lilia coaxed the man in a voice that nearly\nvanished."
+                            ],
+                            "_original": "少ししてリリアは消え入りそうな声で男を誘う。"
                         },
                         {
                             "code": 235,
@@ -4401,15 +4445,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "・・・・ぅ、動いていいですよっ。"
-                            ]
+                                "...Y-you can move now."
+                            ],
+                            "_original": "・・・・ぅ、動いていいですよっ。"
                         },
                         {
                             "code": 101,
@@ -4419,15 +4465,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "っ！"
-                            ]
+                                "Ngh!"
+                            ],
+                            "_original": "っ！"
                         },
                         {
                             "code": 101,
@@ -4444,8 +4492,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男はリリアの誘惑に負けそのまま腰を動かした。"
-                            ]
+                                "Giving in to Lilia's invitation, the man started moving his\nhips just like that."
+                            ],
+                            "_original": "男はリリアの誘惑に負けそのまま腰を動かした。"
                         },
                         {
                             "code": 221,
@@ -4500,15 +4549,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "んぁっ、あ゛あぁっ、んんっぅ・・・。"
-                            ]
+                                "Nhah, ah, aah, nngh..."
+                            ],
+                            "_original": "んぁっ、あ゛あぁっ、んんっぅ・・・。"
                         },
                         {
                             "code": 101,
@@ -4525,15 +4576,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "乱暴なピストンが続いたが、痛みも引いてきてリリアはだんだん快"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "感の方が勝ってきていた。"
-                            ]
+                                "The rough thrusting continued, but the pain faded and the\npleasure gradually began to win out for Lilia."
+                            ],
+                            "_original": "乱暴なピストンが続いたが、痛みも引いてきてリリアはだんだん快\n感の方が勝ってきていた。"
                         },
                         {
                             "code": 101,
@@ -4543,15 +4588,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "あ゛っ、んっぅ、かっ、身体が変になってるっ！"
-                            ]
+                                "Agh, nngh, m-my body's going weird!"
+                            ],
+                            "_original": "あ゛っ、んっぅ、かっ、身体が変になってるっ！"
                         },
                         {
                             "code": 101,
@@ -4561,15 +4608,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ああっ♡んっ♡んんっっ～～♡"
-                            ]
+                                "Aah♡ Nnh♡ Nngh～～♡"
+                            ],
+                            "_original": "ああっ♡んっ♡んんっっ～～♡"
                         },
                         {
                             "code": 101,
@@ -4579,15 +4628,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "も゛っ、もっとぉ・・・！"
-                            ]
+                                "M-more...!"
+                            ],
+                            "_original": "も゛っ、もっとぉ・・・！"
                         },
                         {
                             "code": 101,
@@ -4597,15 +4648,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（なんだこいつ。さっきまで処女だったのに・・・）"
-                            ]
+                                "(The hell is with this girl? She was a virgin until a second\nago...)"
+                            ],
+                            "_original": "（なんだこいつ。さっきまで処女だったのに・・・）"
                         },
                         {
                             "code": 101,
@@ -4622,8 +4675,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男は若干引きながらも、ピストンを続けた。"
-                            ]
+                                "A little put off, the man kept up his thrusting anyway."
+                            ],
+                            "_original": "男は若干引きながらも、ピストンを続けた。"
                         },
                         {
                             "code": 101,
@@ -4633,15 +4687,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "あ゛あっ、んっっぅ、ぐっっ、ふぅぅっ・・・・。"
-                            ]
+                                "Agh, nngh, guh, hngh..."
+                            ],
+                            "_original": "あ゛あっ、んっっぅ、ぐっっ、ふぅぅっ・・・・。"
                         },
                         {
                             "code": 101,
@@ -4651,15 +4707,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "あぁっ、きもちっ・・・、もっと奥にっ・・・♡。"
-                            ]
+                                "Aah, it feels good... deeper...♡"
+                            ],
+                            "_original": "あぁっ、きもちっ・・・、もっと奥にっ・・・♡。"
                         },
                         {
                             "code": 101,
@@ -4669,15 +4727,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "変態のくせにチンポねだりやがって。"
-                            ]
+                                "Begging for cock when you're such a pervert."
+                            ],
+                            "_original": "変態のくせにチンポねだりやがって。"
                         },
                         {
                             "code": 101,
@@ -4687,15 +4747,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "んんっ♡あぁっ♡はぁっ、はぁっ♡"
-                            ]
+                                "Nngh♡ Aah♡ Haah, haah♡"
+                            ],
+                            "_original": "んんっ♡あぁっ♡はぁっ、はぁっ♡"
                         },
                         {
                             "code": 101,
@@ -4705,15 +4767,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（ぐっ、そろそろ射精そうだっ。）"
-                            ]
+                                "(Nngh, I'm about to cum...)"
+                            ],
+                            "_original": "（ぐっ、そろそろ射精そうだっ。）"
                         },
                         {
                             "code": 101,
@@ -4723,15 +4787,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "くっ、じゃあお望み通り一番奥で射精してやるよ。"
-                            ]
+                                "Guh, fine, I'll give you what you want and cum in your\ndeepest spot."
+                            ],
+                            "_original": "くっ、じゃあお望み通り一番奥で射精してやるよ。"
                         },
                         {
                             "code": 245,
@@ -4776,15 +4842,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（っ・・・・！な、中はっ・・・・）"
-                            ]
+                                "(Ngh...! I-inside...)"
+                            ],
+                            "_original": "（っ・・・・！な、中はっ・・・・）"
                         },
                         {
                             "code": 101,
@@ -4801,8 +4869,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "一瞬男の言葉に凍り付いたが、"
-                            ]
+                                "For an instant she froze at the man's words, but then,"
+                            ],
+                            "_original": "一瞬男の言葉に凍り付いたが、"
                         },
                         {
                             "code": 101,
@@ -4812,15 +4881,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（な、中に出されちゃったらどうなっちゃうんだろう・・・♡）"
-                            ]
+                                "(I-I wonder what'll happen to me if he cums inside...♡)"
+                            ],
+                            "_original": "（な、中に出されちゃったらどうなっちゃうんだろう・・・♡）"
                         },
                         {
                             "code": 101,
@@ -4837,15 +4908,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "刹那的な欲望に負け、特に抵抗するでもなく男のピストンを受け入"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "れる。"
-                            ]
+                                "Giving in to her fleeting desire, she accepted the man's\nthrusts without really resisting."
+                            ],
+                            "_original": "刹那的な欲望に負け、特に抵抗するでもなく男のピストンを受け入\nれる。"
                         },
                         {
                             "code": 101,
@@ -4855,15 +4920,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "うわぁぁ、もう射精るっ！このままイクぞぉ！"
-                            ]
+                                "Uwaah, I'm gonna cum! I'm cumming just like this!"
+                            ],
+                            "_original": "うわぁぁ、もう射精るっ！このままイクぞぉ！"
                         },
                         {
                             "code": 101,
@@ -4873,15 +4940,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "わっ、私もっ・・・、もうっ・・・、イキそっ・・・。"
-                            ]
+                                "I-I'm... almost... gonna cum too..."
+                            ],
+                            "_original": "わっ、私もっ・・・、もうっ・・・、イキそっ・・・。"
                         },
                         {
                             "code": 101,
@@ -4891,15 +4960,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "あ゛あ゛っ、んんっ、はぁっ、はぁっ、はぁっ・・・♡。"
-                            ]
+                                "Agh, nngh, haah, haah, haah...♡"
+                            ],
+                            "_original": "あ゛あ゛っ、んんっ、はぁっ、はぁっ、はぁっ・・・♡。"
                         },
                         {
                             "code": 246,
@@ -4916,15 +4987,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "い、イクっ！イクっ、イクイクぅぅぅ♡"
-                            ]
+                                "I-I'm cumming! Cumming, cumming, cummiiing♡"
+                            ],
+                            "_original": "い、イクっ！イクっ、イクイクぅぅぅ♡"
                         },
                         {
                             "code": 224,
@@ -5004,8 +5077,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "びゅるるるるるっ！"
-                            ]
+                                "Spurrrrt!"
+                            ],
+                            "_original": "びゅるるるるるっ！"
                         },
                         {
                             "code": 101,
@@ -5022,8 +5096,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男は最後に、強く奥まで突き射精した。"
-                            ]
+                                "At the very end, the man thrust hard and deep as he came."
+                            ],
+                            "_original": "男は最後に、強く奥まで突き射精した。"
                         },
                         {
                             "code": 101,
@@ -5033,15 +5108,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（あっ、あぁ・・・、な、中にっ・・・。）"
-                            ]
+                                "(Ah, aah... i-inside me...)"
+                            ],
+                            "_original": "（あっ、あぁ・・・、な、中にっ・・・。）"
                         },
                         {
                             "code": 101,
@@ -5051,15 +5128,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "はあはあ・・・。"
-                            ]
+                                "Haah, haah..."
+                            ],
+                            "_original": "はあはあ・・・。"
                         },
                         {
                             "code": 101,
@@ -5076,15 +5155,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男はひとしきり射精をし、そのまま抜こうとするが、本来の目的を"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "いまさら思い出した。"
-                            ]
+                                "The man finished ejaculating and went to pull out, when he\nsuddenly remembered his original purpose."
+                            ],
+                            "_original": "男はひとしきり射精をし、そのまま抜こうとするが、本来の目的を\nいまさら思い出した。"
                         },
                         {
                             "code": 230,
@@ -5101,15 +5174,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（俺は小便をしにトイレに来たのに何してんだ。）"
-                            ]
+                                "(I came to the restroom to take a piss, so what the hell am\nI doing?)"
+                            ],
+                            "_original": "（俺は小便をしにトイレに来たのに何してんだ。）"
                         },
                         {
                             "code": 101,
@@ -5119,15 +5194,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（いや、そんなことよりも射精したからか、小便してえ。）"
-                            ]
+                                "(No, more importantly, maybe because I came, I really gotta\npiss.)"
+                            ],
+                            "_original": "（いや、そんなことよりも射精したからか、小便してえ。）"
                         },
                         {
                             "code": 101,
@@ -5137,15 +5214,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（・・・・この変態女ならいいだろっ・・・。）"
-                            ]
+                                "(...This perverted bitch won't mind, right...)"
+                            ],
+                            "_original": "（・・・・この変態女ならいいだろっ・・・。）"
                         },
                         {
                             "code": 101,
@@ -5162,8 +5241,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "男は射精して子宮口にピタッと性器がついたまま放尿した。"
-                            ]
+                                "With his cock still pressed right against her cervix after\ncumming, the man let loose and pissed."
+                            ],
+                            "_original": "男は射精して子宮口にピタッと性器がついたまま放尿した。"
                         },
                         {
                             "code": 250,
@@ -5215,8 +5295,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "しょぉぉぉぉぉ～"
-                            ]
+                                "Shhhhhhh～"
+                            ],
+                            "_original": "しょぉぉぉぉぉ～"
                         },
                         {
                             "code": 101,
@@ -5226,15 +5307,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（えっ・・・、この温かいのってもしかして・・・）"
-                            ]
+                                "(Huh... this warm feeling, could it be...)"
+                            ],
+                            "_original": "（えっ・・・、この温かいのってもしかして・・・）"
                         },
                         {
                             "code": 101,
@@ -5244,15 +5327,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（おしっこしてるっ！？）"
-                            ]
+                                "(He's peeing?!)"
+                            ],
+                            "_original": "（おしっこしてるっ！？）"
                         },
                         {
                             "code": 101,
@@ -5262,15 +5347,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（・・・・・・。）"
-                            ]
+                                "(...)"
+                            ],
+                            "_original": "（・・・・・・。）"
                         },
                         {
                             "code": 101,
@@ -5280,15 +5367,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（あっ、温かい・・・・・。）"
-                            ]
+                                "(Ah, it's warm...)"
+                            ],
+                            "_original": "（あっ、温かい・・・・・。）"
                         },
                         {
                             "code": 101,
@@ -5298,15 +5387,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（この感覚嫌いじゃないかも・・・。）"
-                            ]
+                                "(Maybe I don't hate this feeling...)"
+                            ],
+                            "_original": "（この感覚嫌いじゃないかも・・・。）"
                         },
                         {
                             "code": 101,
@@ -5316,15 +5407,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（・・・・・・・・。）"
-                            ]
+                                "(...)"
+                            ],
+                            "_original": "（・・・・・・・・。）"
                         },
                         {
                             "code": 101,
@@ -5334,15 +5427,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "あっ、あの・・・。もっ、もっとしてくださいっ・・・・。"
-                            ]
+                                "Um, excuse me... P-please do it more..."
+                            ],
+                            "_original": "あっ、あの・・・。もっ、もっとしてくださいっ・・・・。"
                         },
                         {
                             "code": 101,
@@ -5352,15 +5447,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（・・・・・・・・。）"
-                            ]
+                                "(...)"
+                            ],
+                            "_original": "（・・・・・・・・。）"
                         },
                         {
                             "code": 101,
@@ -5370,15 +5467,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（ま、マジか？文字通り便女じゃん・・・。）"
-                            ]
+                                "(A-are you serious? She's a literal toilet whore...)"
+                            ],
+                            "_original": "（ま、マジか？文字通り便女じゃん・・・。）"
                         },
                         {
                             "code": 101,
@@ -5395,8 +5494,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "新たな扉が開いてしまったリリアに男の方が引いていた。"
-                            ]
+                                "It was the man who was put off by Lilia, for whom a new door\nhad opened."
+                            ],
+                            "_original": "新たな扉が開いてしまったリリアに男の方が引いていた。"
                         },
                         {
                             "code": 221,
@@ -5418,15 +5518,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "その後、男は友人数人を呼び何時間もリリアを便器のように扱い続"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "けた。"
-                            ]
+                                "After that, the man called a few friends and kept treating\nLilia like a toilet for hours on end."
+                            ],
+                            "_original": "その後、男は友人数人を呼び何時間もリリアを便器のように扱い続\nけた。"
                         },
                         {
                             "code": 242,
@@ -5450,8 +5544,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "リリアは公園の便女として男に奉仕し続けるのだった。"
-                            ]
+                                "And so Lilia went on serving the men as the park's toilet\nwhore."
+                            ],
+                            "_original": "リリアは公園の便女として男に奉仕し続けるのだった。"
                         },
                         {
                             "code": 235,
@@ -5482,21 +5577,26 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "直前のイベントに戻りますか？"
-                            ]
+                                "Return to right before this event?"
+                            ],
+                            "_original": "直前のイベントに戻りますか？"
                         },
                         {
                             "code": 102,
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ（Game Over)"
+                                    "Yes",
+                                    "No (Game Over)"
                                 ],
                                 -1,
                                 -1,
                                 1,
                                 1
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ（Game Over)"
                             ]
                         },
                         {
@@ -5611,8 +5711,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "リリアはおしっこを途中でやめ、急いで個室に戻った。"
-                            ]
+                                "Lilia cut her pee short and hurried back into the stall."
+                            ],
+                            "_original": "リリアはおしっこを途中でやめ、急いで個室に戻った。"
                         },
                         {
                             "code": 101,
@@ -5629,8 +5730,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "その後、男の声が聞こえてきた。"
-                            ]
+                                "A moment later, she heard a man's voice."
+                            ],
+                            "_original": "その後、男の声が聞こえてきた。"
                         },
                         {
                             "code": 101,
@@ -5640,15 +5742,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "うわっ、小便飛び散りすぎだろっ。"
-                            ]
+                                "Whoa, piss splattered everywhere."
+                            ],
+                            "_original": "うわっ、小便飛び散りすぎだろっ。"
                         },
                         {
                             "code": 101,
@@ -5658,15 +5762,17 @@
                                 0,
                                 0,
                                 2,
-                                "男"
-                            ]
+                                "Man"
+                            ],
+                            "_original": "男"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "さっきまで酔っ払いでもいたのか・・・？"
-                            ]
+                                "Was some drunk just in here or something...?"
+                            ],
+                            "_original": "さっきまで酔っ払いでもいたのか・・・？"
                         },
                         {
                             "code": 101,
@@ -5676,15 +5782,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（あっ、あははっ・・・。危なかった・・・。）"
-                            ]
+                                "(Ah, ahaha... That was close...)"
+                            ],
+                            "_original": "（あっ、あははっ・・・。危なかった・・・。）"
                         },
                         {
                             "code": 101,
@@ -5701,15 +5809,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "リリアは赤面しながら男がトイレから出るまで着替えながら待って"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "いた。"
-                            ]
+                                "Blushing, Lilia got dressed while she waited for the man to\nleave the restroom."
+                            ],
+                            "_original": "リリアは赤面しながら男がトイレから出るまで着替えながら待って\nいた。"
                         },
                         {
                             "code": 230,
@@ -5733,8 +5835,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "その後、慎重に男子トイレから出て自分のアパートに帰った。"
-                            ]
+                                "After that, she carefully slipped out of the men's restroom\nand headed back to her apartment."
+                            ],
+                            "_original": "その後、慎重に男子トイレから出て自分のアパートに帰った。"
                         },
                         {
                             "code": 121,
@@ -5932,15 +6035,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "個室に入ったリリアは、今日は裸で住宅地の方に行ってみようと思"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "い人気のない場所に服を隠そうとしていた。"
-                            ]
+                                "Lilia stepped into a stall, planning to head toward the\nresidential district naked today, and looked for a deserted\nspot to hide her clothes."
+                            ],
+                            "_original": "個室に入ったリリアは、今日は裸で住宅地の方に行ってみようと思\nい人気のない場所に服を隠そうとしていた。"
                         },
                         {
                             "code": 101,
@@ -5950,15 +6047,17 @@
                                 0,
                                 0,
                                 2,
-                                "リリア"
-                            ]
+                                "Lilia"
+                            ],
+                            "_original": "リリア"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[17]よ、よりにもよって男子トイレに自分の服を隠すなんて・・・。"
-                            ]
+                                "\\F[17]O-Of all places, hiding my own clothes in the men's\nrestroom..."
+                            ],
+                            "_original": "\\F[17]よ、よりにもよって男子トイレに自分の服を隠すなんて・・・。"
                         },
                         {
                             "code": 101,
@@ -5975,15 +6074,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\F[17]数日前までの自分からは想像もつかない行動に不思議と受け入れて"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いる自分に驚いていた。"
-                            ]
+                                "\\F[17]She was surprised to find herself strangely accepting of\nbehavior she couldn't have imagined from the girl she was\njust a few days ago."
+                            ],
+                            "_original": "\\F[17]数日前までの自分からは想像もつかない行動に不思議と受け入れて\nいる自分に驚いていた。"
                         },
                         {
                             "code": 250,
@@ -6012,8 +6105,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "慣れた手つきで服を脱ぎ、紙袋に入れ外に出た。"
-                            ]
+                                "With practiced hands she slipped off her clothes, stuffed\nthem into a paper bag, and stepped outside."
+                            ],
+                            "_original": "慣れた手つきで服を脱ぎ、紙袋に入れ外に出た。"
                         },
                         {
                             "code": 129,
