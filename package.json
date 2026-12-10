@@ -1,0 +1,12 @@
+{
+    "name": "rmmz-game",
+    "main": "index.html",
+    "chromium-args": "--force-color-profile=srgb --disable-devtools",
+    "window": {
+        "title": "リリアの夜のおでかけ日記",
+        "width": 1280,
+        "height": 960,
+        "position": "center",
+        "icon": "icon/icon.png"
+    }
+}

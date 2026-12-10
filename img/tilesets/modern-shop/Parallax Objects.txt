@@ -1,0 +1,9 @@
+Parallax objects are pieces you can use to make your own shelves via an art program with layers.
+
+They are not meant to be used alone in a tileset or an event.
+
+---
+パララックスオブジェクト（Parallax Objects.png）のファイルは画像編集ソフト等を利用して、
+加工いただくことでご利用可能となります。
+
+そのままタイルセットとしてご利用することは不可となっておりますので、ご注意ください。
